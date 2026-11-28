@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Active keys</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Authenticated requests</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Clear Filters</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Create New Key</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Create a personal API key to publish npm packages using your account permissions.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Create a personal key to publish packages with your account permissions.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Create your first key</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Expires</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expiring Soon</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Expiring Soonest</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filter by status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Keys use your current account permissions.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Manage publishing credentials and see how they are used.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Manage publishing credentials, monitor usage, and control key expiration.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Most Calls</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Name / key</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>New key</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Newest First</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>No API keys match your current filter.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>No API keys yet.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publications</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Published Packages</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Recently Used</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Requests</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Revoke</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Search API keys</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Search name or package...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sort API keys</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Expires</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / expiry</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Successful publications</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Calls</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Use</value>

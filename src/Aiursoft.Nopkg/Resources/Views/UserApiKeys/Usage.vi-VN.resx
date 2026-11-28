@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Đã tạo API Key!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>Khóa API</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Quay lại API Keys</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>Cấu hình npm Registry</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Sao chép</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Đã hết hạn</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Hết hạn</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Tiền tố khóa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần cuối sử dụng</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Chưa bao giờ</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Không có hạn</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Vui lòng sao chép khóa API mới của bạn ngay bây giờ. Bạn sẽ không thể xem lại nó nữa!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>Chỉ định client npm cục bộ của bạn đến registry này một lần để các lần cài đặt được phân giải từ đó.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>Đăng xuất bằng npm</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>Đặt NOPKG_TOKEN thành khóa đã lưu của bạn, sau đó thêm mục này vào cấu hình npm riêng tư của bạn.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Chỉ hiển thị một lần</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Lưu trữ khóa dưới dạng bí mật CI được che mờ thay vì cam kết nó vào hệ thống kiểm soát phiên bản.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Hãy lưu bí mật này trong trình quản lý mật khẩu hoặc kho bí mật CI của bạn.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Cách sử dụng</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Sử dụng trong CI / Biến môi trường</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Sử dụng khóa này để xác thực npm CLI hoặc các pipeline CI với registry gói này.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Chìa khóa API mới của bạn</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Khóa mới của bạn</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} lượt gọi</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} bản phát hành</value>
   </data>
 
 </root>

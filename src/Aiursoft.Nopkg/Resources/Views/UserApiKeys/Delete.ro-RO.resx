@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Anulare</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Clienții care utilizează această cheie vor pierde accesul.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Confirmă revocarea</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirat</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expiră</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixul cheii</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Fără expirare</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Dezactivați permanent această acreditare pentru a nu mai putea autentifica.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>Revocare cheie API</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Revocă cheia</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Această acțiune nu poate fi anulată. Clienții și conductele care folosesc această cheie vor pierde accesul imediat.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total apeluri</value>
   </data>
 
 </root>

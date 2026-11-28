@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 an</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Ani</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 ani</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 de zile</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>Un nume care vă ajută să identificați unde este utilizată această cheie.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anulare</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Creat</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>Editare cheie API</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>Introduceți o dată și oră UTC sau lăsați câmpul gol pentru a nu expira.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Timp de expirare</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Expirarea este obligatorie și nu poate depăși 100 de ani de la momentul actual.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nume descriptiv</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixul cheii</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>Detalii cheie</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>Salvează modificările</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>Salvarea păstrează aceeași cheie. Aplicatiile nu trebuie să își actualizeze credentialele.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total apeluri</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Actualizați numele prietenos sau data expirării cheii fără a roti secretul.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>ex. GitLab CI, Laptopul meu</value>
   </data>
 
 </root>

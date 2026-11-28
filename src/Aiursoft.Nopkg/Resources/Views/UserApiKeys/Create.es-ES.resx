@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 día</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 mes</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 semana</value>
+  </data>
+  <data name="1 year" xml:space="preserve">
     <value>1 año</value>
   </data>
   <data name="10 years" xml:space="preserve">
     <value>10 años</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 años</value>
   </data>
   <data name="30 days" xml:space="preserve">
     <value>30 días</value>
@@ -30,11 +42,29 @@
   <data name="7 days" xml:space="preserve">
     <value>7 días</value>
   </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Un nombre para ayudarte a identificar dónde se utiliza esta clave.</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Crear nueva clave API</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Caducidad</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nombre descriptivo</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Genere una credencial personal para publicar paquetes con los permisos de su cuenta.</value>
+  </data>
   <data name="Generate key" xml:space="preserve">
     <value>Generar clave</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Las claves caducan automáticamente (máximo 100 años). Puede ajustar el tiempo de caducidad más adelante sin rotar la clave.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Nunca</value>
@@ -42,8 +72,14 @@
   <data name="New API key" xml:space="preserve">
     <value>Nueva clave API</value>
   </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Detalles de la nueva clave</value>
+  </data>
   <data name="e.g. CI pipeline" xml:space="preserve">
     <value>p. ej. CI pipeline</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>p. ej. GitLab CI, Mi portátil</value>
   </data>
 
 </root>

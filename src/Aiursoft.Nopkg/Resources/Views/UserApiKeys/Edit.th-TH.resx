@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 ปี</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 ปี</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 ปี</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 วัน</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>ชื่อเพื่อช่วยให้คุณระบุได้ว่าคีย์นี้ถูกใช้งานที่ไหน</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>แก้ไขคีย์ API</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>ป้อนเวลา UTC หรือเว้นว่างหากไม่ต้องการกำหนดวันหมดอายุ</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>เวลาหมดอายุ</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>กำหนดเวลาหมดอายุเป็นสิ่งที่จำเป็นและไม่สามารถเกิน 100 ปีจากปัจจุบันได้</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>ชื่อที่เป็นมิตร</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>ส่วนหัวของคีย์</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>รายละเอียดคีย์</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>ใช้ล่าสุด</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่เคย</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>บันทึกการเปลี่ยนแปลง</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>การบันทึกจะรักษา key เดิมไว้ แอปพลิเคชันไม่จำเป็นต้องอัปเดตข้อมูลรับรองตัวตน</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกทั้งหมด</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>อัปเดตชื่อที่อ่านง่ายหรือวันหมดอายุของคีย์โดยไม่ต้องหมุนเวียนความลับ</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>เช่น GitLab CI, โน้ตบุ๊กของฉัน</value>
   </data>
 
 </root>

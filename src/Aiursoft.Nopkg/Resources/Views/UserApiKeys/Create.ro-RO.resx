@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 zi</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 Lună</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 săptămână</value>
+  </data>
+  <data name="1 year" xml:space="preserve">
     <value>1 an</value>
   </data>
   <data name="10 years" xml:space="preserve">
     <value>10 ani</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 de ani</value>
   </data>
   <data name="30 days" xml:space="preserve">
     <value>30 de zile</value>
@@ -30,11 +42,29 @@
   <data name="7 days" xml:space="preserve">
     <value>7 zile</value>
   </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Un nume care vă ajută să identificați unde este utilizată această cheie.</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anulează</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Creare cheie API nouă</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Expirare</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Denumire prietenoasă</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Generați o acreditare personală pentru publicarea pachetelor cu permisiunile contului dumneavoastră.</value>
+  </data>
   <data name="Generate key" xml:space="preserve">
     <value>Generează cheie</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Cheile expiră automat (maximum 100 de ani). Puteți ajusta ora de expirare ulterior fără a roti cheia.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Niciodată</value>
@@ -42,8 +72,14 @@
   <data name="New API key" xml:space="preserve">
     <value>Cheia API nouă</value>
   </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Detalii cheie nouă</value>
+  </data>
   <data name="e.g. CI pipeline" xml:space="preserve">
     <value>ex. pipeline CI</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>ex. GitLab CI, Laptopul meu</value>
   </data>
 
 </root>

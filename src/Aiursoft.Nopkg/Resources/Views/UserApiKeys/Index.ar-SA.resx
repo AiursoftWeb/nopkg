@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>المفاتيح النشطة</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>الكل</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>الطلبات المصادقة</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>مسح عوامل التصفية</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>إنشاء مفتاح جديد</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>أنشئ مفتاح API شخصيًا لنشر حزم npm باستخدام صلاحيات حسابك.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>أنشئ مفتاحًا شخصيًا لنشر الحزم بصلاحيات حسابك.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>أنشئ مفاتيح منفصلة لكل جهاز أو خط أنابيب وقم بتدويرها بانتظام. يمكنك تعديل وقت انتهاء صلاحية أي مفتاح (حتى 100 سنة) دون تغيير السرية.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>أنشئ مفتاحك الأول</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>ينتهي</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>قريب الانتهاء</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>تنتهي صلاحيتها قريباً</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>تصفية حسب الحالة</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>تستخدم المفاتيح صلاحيات حسابك الحالية.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>إدارة بيانات اعتماد النشر ومعرفة كيفية استخدامها.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>إدارة بيانات اعتماد النشر، ومراقبة الاستخدام، والتحكم في انتهاء صلاحية المفاتيح.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>أكثر الاستدعاءات</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>الاسم / المفتاح</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>مفتاح جديد</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>الأحدث أولاً</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>لا توجد مفاتيح API تطابق مرشحك الحالي.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>لا توجد مفاتيح API بعد.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>المنشورات</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>الحزم المنشورة</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>المستخدمة مؤخرًا</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>الطلبات</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>إلغاء</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>البحث عن مفاتيح API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>ابحث عن الاسم أو الحزمة...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>فرز مفاتيح API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>تشمل الإحصائيات المفاتيح الموجودة منذ تفعيل تتبع الاستخدام. تعدّ الطلبات عمليات المصادقة الناجحة؛ بينما تعدّ المنشورات إصدارات الحزم الجديدة المخزنة.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>الحالة / تاريخ الانتهاء</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>الحالة / الانتهاء</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>النشر الناجح</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>إجمالي المكالمات</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>استخدام</value>

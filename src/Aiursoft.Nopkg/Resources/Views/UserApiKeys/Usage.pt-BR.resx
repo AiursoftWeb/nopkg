@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Chave de API criada!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>Chaves de API</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ativa</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Voltar para Chaves de API</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>Configurar o Registro npm</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Copiar</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Expirado</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expira</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expirando em breve</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixo da Chave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Último Uso</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Sem expiração</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Copie sua nova chave de API agora. Você não poderá vê-la novamente!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>Aponte seu cliente npm local para este registro uma vez para que as instalações sejam resolvidas a partir dele.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>Publicar com npm</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>Defina NOPKG_TOKEN como a chave salva e adicione esta entrada à sua configuração privada do npm.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Exibido Uma Vez</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Armazene a chave como um segredo mascarado de CI, em vez de commitá-la no controle de versão.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Guarde este segredo no seu gerenciador de senhas ou no cofre de segredos do CI.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Uso</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Usar em CI / Variáveis de Ambiente</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Use esta chave para autenticar o npm CLI ou pipelines de CI com este registro de pacotes.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Sua Nova Chave de API</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Sua nova chave</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} chamadas</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} publicações</value>
   </data>
 
 </root>

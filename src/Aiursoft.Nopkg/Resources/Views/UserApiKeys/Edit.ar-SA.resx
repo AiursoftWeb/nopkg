@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+ سنة واحدة</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 سنوات</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 سنوات</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 أيام</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>اسم يساعدك في تحديد مكان استخدام هذا المفتاح.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>إلغاء</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>تم الإنشاء</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>تعديل مفتاح API</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>أدخل وقتًا بتوقيت UTC، أو اتركه فارغًا لعدم وجود انتهاء صلاحية.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>وقت الانتهاء</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>الموعد النهائي مطلوب ولا يمكن أن يتجاوز 100 سنوات من الآن.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>الاسم الوصفي</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>بادئة المفتاح</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>تفاصيل المفتاح</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>آخر استخدام</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>أبدًا</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>حفظ التغييرات</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>يبقي الحفظ على المفتاح نفسه. لا تحتاج التطبيقات إلى تحديث بيانات الاعتماد الخاصة بها.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>إجمالي المكالمات</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>قم بتحديث الاسم الوصفي للمفتاح أو وقت انتهائه دون تدوير السرية.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>مثال: GitLab CI، حاسوبي الشخصي</value>
   </data>
 
 </root>

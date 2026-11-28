@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktiva nycklar</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Alla</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Autentiserade begäranden</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Rensa filter</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Skapa ny nyckel</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Skapa en personlig API-nyckel för att publicera npm-paket med hjälp av dina kontos behörigheter.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Skapa en personlig nyckel för att publicera paket med dina kontotillstånd.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Skapa separata nycklar per maskin eller pipeline och rotera dem regelbundet. Du kan justera utgångstiden för vilken nyckel som helst (upp till 100 år) utan att ändra hemligheten.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Skapa din första nyckel</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Gördes</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Utgår snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Snart utgående</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrera efter status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Nycklar använder behörigheterna för ditt aktuella konto.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Hantera publiceringsuppgifter och se hur de används.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Hantera publiceringsuppgifter, övervaka användning och kontrollera nyckelutgång.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest anrop</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Namn / nyckel</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Ny nyckel</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyast först</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Inga API-nycklar matchar din aktuella filtrering.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Inga API-nycklar ännu.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publiceringar</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Publicerade paket</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Senast använda</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Begäranden</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Återkalla</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Sök API-nycklar</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Sök namn eller paket...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortera API-nycklar</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistikerna gäller befintliga nycklar sedan användningsspårning aktiverades. Anslags räkna lyckade autentiseringar; publikationer räkna nyligen lagrade paketversioner.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Utgår</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / utgång</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Vällyckade publiceringar</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Totalt antal anrop</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Använd</value>

@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktive nøgler</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Autentificerede anmodninger</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Ryd filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Opret ny nøgle</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Opret en personlig API-nøgle til at publicere npm-pakker ved hjælp af dine kontoerettigheder.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Opret en personlig nøgle til at publicere pakker med dine konto-beføjelser.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Opret separate nøgler pr. maskine eller pipeline og roter dem regelmæssigt. Du kan justere udløbstidspunktet for enhver nøgle (op til 100 år) uden at ændre hemmeligheden.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Opret din første nøgle</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Udløber</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Udløber først</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrér efter status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Nøgler bruger dine aktuelle kontoerettigheder.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Administrér publiceringsoplysninger og se, hvordan de bruges.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Administrér publiceringsbekræftelser, overvåg brug og kontroller nøgleudløb.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest opkald</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Navn / nøgle</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Ny nøgle</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyeste først</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Ingen API-nøgler matcher dit aktuelle filter.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Ingen API-nøgler endnu.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publiceringer</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Publicerede pakker</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Senest brugt</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Anmodninger</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Forkast</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Søg API-nøgler</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Søg på navn eller pakke...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortér API-nøgler</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistikkerne dækker eksisterende nøgler, siden brugssporing blev aktiveret. Forespørgsler tæller vellykkede autentificeringer; publikationer tæller nytilføjede pakkeversioner.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Udløber</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / udløb</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Vellykkede publiceringer</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Sammenlignede opkald</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Brug</value>

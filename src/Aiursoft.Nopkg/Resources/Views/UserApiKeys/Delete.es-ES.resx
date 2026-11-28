@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Activa</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Los clientes que utilizan esta clave perderán el acceso.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Confirmar revocación</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Caducada</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Caduca</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefijo de la clave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Último uso</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Sin caducidad</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Desactive permanentemente esta credencial para que ya no pueda autenticarse.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>Revocar la clave de API</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Revocar clave</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Esta acción no se puede deshacer. Los clientes y pipelines que utilicen esta clave perderán el acceso de inmediato.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Llamadas totales</value>
   </data>
 
 </root>

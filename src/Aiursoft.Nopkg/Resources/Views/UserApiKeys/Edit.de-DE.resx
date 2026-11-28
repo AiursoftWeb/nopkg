@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 Jahr</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Jahre</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 Jahre</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 Tage</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>Ein Name, der Ihnen hilft zu identifizieren, wo dieser Schlüssel verwendet wird.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Abbrechen</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Erstellt</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>API-Schlüssel bearbeiten</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>Geben Sie eine UTC-Zeit ein oder lassen Sie das Feld leer, um keine Ablaufzeit festzulegen.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Ablaufzeit</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Ein Ablaufdatum ist erforderlich und darf höchstens 100 Jahre in der Zukunft liegen.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Anzeigename</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Schlüsselpräfix</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>Schlüsseldetails</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zuletzt verwendet</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nie</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>Änderungen speichern</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>Beim Speichern bleibt derselbe Schlüssel erhalten. Anwendungen müssen ihre Anmeldedaten nicht aktualisieren.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Gesamtanfragen</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Aktualisieren Sie den beschreibenden Namen oder das Ablaufdatum des Schlüssels, ohne das Geheimnis zu rotieren.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>z. B. GitLab CI, Mein Laptop</value>
   </data>
 
 </root>

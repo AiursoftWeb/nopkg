@@ -21,8 +21,14 @@
       <data name="Expiration" xml:space="preserve">
     <value>Expirare</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Timp de expirare</value>
+  </data>
   <data name="Expiration time (UTC)" xml:space="preserve">
     <value>Timp de expirare (UTC)</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Denumire prietenoasă</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nume</value>

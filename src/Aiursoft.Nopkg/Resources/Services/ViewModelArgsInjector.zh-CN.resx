@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>API 密钥使用情况</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API 密钥</value>
   </data>
   <data name="Access Denied" xml:space="preserve">
@@ -59,6 +62,9 @@
   </data>
   <data name="Click to login" xml:space="preserve">
     <value>点击登录</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>创建 API 密钥</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>创建角色</value>

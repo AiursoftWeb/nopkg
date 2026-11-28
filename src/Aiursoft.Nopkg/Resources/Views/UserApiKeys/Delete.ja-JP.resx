@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>キャンセル</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>このキーを使用しているクライアントは、アクセスを失います。</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>失効の確認</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>期限</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>キープレフィックス</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最終使用日時</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>未使用</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>有効期限なし</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>この資格情報を永久に無効にし、認証ができなくなります。</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>APIキーの無効化</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>キーの無効化</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>この操作は元に戻せません。このキーを使用しているクライアントおよびパイプラインは、すぐにアクセス権を失います。</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>総呼び出し数</value>
   </data>
 
 </root>
