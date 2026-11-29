@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>Đã cập nhật khóa API.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Phân trang khóa API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Thao tác</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Đóng</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sắp xếp cột</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Tạo khóa mới</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>Mới nhất trước</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>Không có khóa API nào khớp với bộ lọc hiện tại của bạn.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Chưa có bản phát hành nào được ghi nhận</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Trước</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Các bản phát hành</value>

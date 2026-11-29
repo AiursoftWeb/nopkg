@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API-ключ оновлено.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Навігація по сторінках API-ключів</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Дії</value>
   </data>
@@ -36,11 +39,32 @@
   <data name="Active keys" xml:space="preserve">
     <value>Активні ключі</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Усі</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Автентифіковані запити</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Очистити фільтри</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Сортування за стовпцем</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Створити новий ключ</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Створіть особистий API-ключ, щоб публікувати пакети npm за допомогою прав вашого облікового запису.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Створіть особистий ключ для публікації пакетів з правами вашого облікового запису.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Створюйте окремі ключі для кожної машини або конвеєра та регулярно оновлюйте їх. Ви можете змінити час завершення дії будь-якого ключа (до 100 років), не змінюючи секрет.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Створіть свій перший ключ</value>
@@ -60,6 +84,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Діє до</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Скоро закінчиться</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Спершу закінчуються</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Фільтр за статусом</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Ключі використовують ваші поточні дозволи облікового запису.</value>
   </data>
@@ -72,6 +105,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Керуйте обліковими даними для публікації та переглядайте, як вони використовуються.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Керуйте обліковими даними для публікації, відстежуйте використання та контролюйте термін дії ключів.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Найбільше викликів</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Назва / ключ</value>
   </data>
@@ -80,6 +119,15 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Нова ключ</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Спочатку нові</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Жоден API-ключ не відповідає вашому поточному фільтру.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Поки немає ключів API.</value>
@@ -90,8 +138,17 @@
   <data name="No publications recorded" xml:space="preserve">
     <value>Немає записаних публікацій</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Попередня</value>
+  </data>
   <data name="Publications" xml:space="preserve">
     <value>Публікації</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Опубліковані пакети</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Нещодавно використані</value>
   </data>
   <data name="Requests" xml:space="preserve">
     <value>Запити</value>
@@ -99,14 +156,29 @@
   <data name="Revoke" xml:space="preserve">
     <value>Відкликати</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Пошук API-ключів</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Пошук за назвою або пакетом...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Сортування API-ключів</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Статистика охоплює наявні ключі з моменту ввімкнення відстеження використання. Запити облікують успішні автентифікації; публікації обліковують нові збережені версії пакетів.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Статус / Діє до</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Статус / термін дії</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Успішні публікації</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Загальна кількість викликів</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Використати</value>

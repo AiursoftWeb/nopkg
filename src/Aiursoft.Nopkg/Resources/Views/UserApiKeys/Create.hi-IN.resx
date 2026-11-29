@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 दिन</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 महीना</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 सप्ताह</value>
+  </data>
+  <data name="1 year" xml:space="preserve">
     <value>1 वर्ष</value>
   </data>
   <data name="10 years" xml:space="preserve">
     <value>10 वर्ष</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 वर्ष</value>
   </data>
   <data name="30 days" xml:space="preserve">
     <value>30 दिन</value>
@@ -30,11 +42,29 @@
   <data name="7 days" xml:space="preserve">
     <value>7 दिन</value>
   </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>एक नाम जो आपको पहचानने में मदद करता है कि यह कुंजी कहाँ उपयोग की जा रही है।</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>नया API कुंजी बनाएं</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>समाप्ति</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>सहज नाम</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>अपने खाते की अनुमतियों के साथ पैकेज प्रकाशित करने के लिए एक व्यक्तिगत क्रेडेंशियल बनाएं।</value>
+  </data>
   <data name="Generate key" xml:space="preserve">
     <value>की बनाएं</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>की स्वतः समाप्त हो जाती हैं (अधिकतम 100 वर्ष)। आप बाद में बिना की को रोटेट किए समाप्ति समय को समायोजित कर सकते हैं।</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>कभी नहीं</value>
@@ -42,8 +72,14 @@
   <data name="New API key" xml:space="preserve">
     <value>नया API की</value>
   </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>नया की विवरण</value>
+  </data>
   <data name="e.g. CI pipeline" xml:space="preserve">
     <value>जैसे CI पाइपलाइन</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>जैसे कि GitLab CI, मेरा लैपटॉप</value>
   </data>
 
 </root>

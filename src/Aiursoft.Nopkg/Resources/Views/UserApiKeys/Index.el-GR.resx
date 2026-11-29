@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>Το κλειδί API ενημερώθηκε.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Σελιδοποίηση κλειδιών API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Ενέργειες</value>
   </data>
@@ -36,11 +39,32 @@
   <data name="Active keys" xml:space="preserve">
     <value>Ενεργές κλειδιά</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Όλα</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Πιστοποιημένες αιτήσεις</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Καθαρισμός Φίλτρων</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Ταξινόμηση Στήλης</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Δημιουργία Νέου Κλειδιού</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Δημιουργήστε ένα προσωπικό κλειδί API για τη δημοσίευση πακέτων npm χρησιμοποιώντας τις άδειες του λογαριασμού σας.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Δημιουργήστε έναν προσωπικό κλειδί για τη δημοσίευση πακέτων με τα δικαιώματα του λογαριασμού σας.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Δημιουργήστε ξεχωριστά κλειδιά ανά μηχανή ή γραμμή παραγωγής και κάντε τα κυκλικά τακτικά. Μπορείτε να ρυθμίσετε τη διάρκεια ισχύος οποιουδήποτε κλειδιού (έως 100 χρόνια) χωρίς να αλλάξετε το μυστικό.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Δημιουργήστε το πρώτο σας κλειδί</value>
@@ -60,6 +84,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Λήγει</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Λήγει Σύντομα</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Εξαιρέσεις που λήγουν συντομότερα</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Φιλτράρισμα κατά κατάσταση</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Τα κλειδιά χρησιμοποιούν τα δικαιώματα του τρέχοντος σας λογαριασμού.</value>
   </data>
@@ -72,6 +105,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Διαχειριστείτε τα διαπιστευτήρια δημοσίευσης και δείτε πώς χρησιμοποιούνται.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Διαχειριστείτε τα διαπιστευτήρια δημοσίευσης, παρακολουθήστε τη χρήση και ελέγξτε την λήξη των κλειδιών.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Περισσότερες Κλήσεις</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Όνομα / κλειδί</value>
   </data>
@@ -80,6 +119,15 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Νέο κλειδί</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Νεότερα πρώτα</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Κανένα κλειδί API δεν ταιριάζει με τον τρέχοντα φίλτρο σας.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Δεν υπάρχουν ακόμη κλειδιά API.</value>
@@ -90,8 +138,17 @@
   <data name="No publications recorded" xml:space="preserve">
     <value>Καμία δημοσίευση καταγεγραμμένη</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Προηγούμενο</value>
+  </data>
   <data name="Publications" xml:space="preserve">
     <value>Δημοσιεύσεις</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Δημοσιευμένα Πακέτα</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Χρησιμοποιήθηκαν πρόσφατα</value>
   </data>
   <data name="Requests" xml:space="preserve">
     <value>Αιτήματα</value>
@@ -99,14 +156,29 @@
   <data name="Revoke" xml:space="preserve">
     <value>Ακύρωση</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Αναζήτηση κλειδιών API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Αναζήτηση ονόματος ή πακέτου...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Ταξινόμηση κλειδιών API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Οι στατιστικές καλύπτουν τα υπάρχοντα κλειδιά από τη στιγμή που ενεργοποιήθηκε η παρακολούθηση χρήσης. Οι αιτήσεις μετρούν τις επιτυχείς ενοποιήσεις; οι δημοσιεύσεις μετρούν τα νέα αποθηκευμένα πρότυπα πακέτων.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Κατάσταση / Λήξη</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Κατάσταση / λήξη</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Επιτυχημένες δημοσιεύσεις</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Συνολικές Κλήσεις</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Χρήση</value>

@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>इस कुंजी का उपयोग करने वाले क्लाइंट एक्सेस खो देंगे।</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>रद्दीकरण की पुष्टि करें</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>समाप्त</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>समाप्ति</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>कुंजी उपसर्ग</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>कभी नहीं</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>कोई समाप्ति नहीं</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>इस क्रेडेंशियल को स्थायी रूप से निष्क्रिय करें ताकि यह अब प्रमाणीकरण नहीं कर सके।</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>API कुंजी रद्द करें</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>कुंजी रद्द करें</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>यह क्रिया पूर्ववत नहीं की जा सकती। इस कुंजी का उपयोग करने वाले क्लाइंट और पाइपलाइन तुरंत एक्सेस खो देंगे।</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>कुल कॉल</value>
   </data>
 
 </root>

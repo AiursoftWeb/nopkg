@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 godina</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 godina</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 godina</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 dana</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>Ime koje vam pomaže identificirati gdje se ova ključ koristi.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Odustani</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Otvoreno</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>Uredi API ključ</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>Unesite UTC vrijeme ili ostavite prazno ako ne istječe.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Vrijeme isteka</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Istjecanje je obavezno i ne smije biti duže od 100 godina od sada.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Prijateljski naziv</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefiks ključa</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>Detalji ključa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zadnje korišteno</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nikad</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>Spremi promjene</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>Spremanje zadržava isti ključ. Aplikacije ne moraju ažurirati svoje vjerodajnice.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Ukupni pozivi</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Ažurirajte korisničko ime ključa ili vrijeme isteka bez rotacije tajke.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>npr. GitLab CI, Moj prijenosnik</value>
   </data>
 
 </root>

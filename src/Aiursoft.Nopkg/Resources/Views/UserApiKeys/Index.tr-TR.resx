@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API anahtarı güncellendi.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API anahtarları sayfalama</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>İşlemler</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Kapat</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sütun Sıralaması</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Yeni Anahtar Oluştur</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>En Yeniler Önce</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Sonraki</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>API anahtarlarınız mevcut filtrenizle eşleşmiyor.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Kayıtlanmış yayın yok</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Önceki</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Yayınlar</value>

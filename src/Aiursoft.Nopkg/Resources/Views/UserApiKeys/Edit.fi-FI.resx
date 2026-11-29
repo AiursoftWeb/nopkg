@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 vuosi</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 vuotta</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 vuotta</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 päivää</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>Nimi, joka auttaa sinua tunnistamaan, missä avainta käytetään.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Peruuta</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Luotu</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>Muokkaa API-avainta</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>Syötä UTC-aika tai jätä tyhjäksi, jos ei ole voimassaajan päättymispäivää.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Voimassaoloajan päättymisaika</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Vanhentumisaika on pakollinen ja ei voi ylittää 100 vuotta nykyhetkestä.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Ystävällinen nimi</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Avainen etuliite</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>Avain tiedot</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Viimeksi käytetty</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ei koskaan</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>Tallenna muutokset</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>Tallennus säilyttää saman avaimen. Sovellusten ei tarvitse päivittää todennustietojaan.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Yhteensä kutsuja</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Päivitä avaimen ystävällinen nimi tai vanhenemisajo ilman, että salaisuus pyöritetään.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>esim. GitLab CI, Oma kannettava</value>
   </data>
 
 </root>

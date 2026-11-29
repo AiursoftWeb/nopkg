@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API-nøgle opdateret.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-nøgler pagination</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Handlinger</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Luk</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortering efter kolonne</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Opret ny nøgle</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>Nyeste først</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>Ingen API-nøgler matcher dit aktuelle filter.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Ingen publiceringer registreret</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Forrige</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Publiceringer</value>

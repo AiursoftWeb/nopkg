@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 वर्ष</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 वर्ष</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 वर्ष</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 दिन</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>एक नाम जो आपको यह पहचानने में मदद करे कि यह कुंजी कहाँ उपयोग की जा रही है।</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>सृष्टि</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>API कुंजी संपादित करें</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>UTC समय दर्ज करें, या कोई समाप्ति नहीं रखने के लिए खाली छोड़ दें।</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>समाप्ति समय</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>समाप्ति आवश्यक है और वर्तमान समय से 100 वर्षों से अधिक नहीं हो सकती।</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>अनुकूलनाम</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>कुंजी प्रिफिक्स</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>की विवरण</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>कभी नहीं</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>परिवर्तन सहेजें</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>सहेजने पर वही कुंजी बना रहती है। एप्लिकेशन को अपनी क्रेडेंशियल्स अपडेट करने की आवश्यकता नहीं है।</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>कुल कॉल</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>सीक्रेट को रोटेट किए बिना की के फ्रेंडली नाम या समाप्ति समय को अपडेट करें।</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>जैसे GitLab CI, मेरा लैपटॉप</value>
   </data>
 
 </root>

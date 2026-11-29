@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API-avain päivitetty.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-avaimien sivutus</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Toiminnot</value>
   </data>
@@ -36,11 +39,32 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktiiviset avaimet</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Kaikki</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Vahvistetut pyynnöt</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Tyhjennä suodattimet</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sulje</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sarakkeen järjestys</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Luo uusi avain</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Luo henkilökohtainen API-avain julkistaaksesi npm-paketit käyttäen tiliäsi koskevia oikeuksia.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Luo henkilökohtainen avain julkistaaksesi paketteja käyttäen tilisi oikeuksia.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Luo erilliset avaimet konekohtaisesti tai putkituskohtaisesti ja pyöritä niitä säännöllisesti. Voit muuttaa minkä tahansa avaimen vanhenemisajan (enintään 100 vuotta) muuttamatta salaisuutta.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Luo ensimmäinen avaimesi</value>
@@ -60,6 +84,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Erääy</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Päätyy pian</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Nojapuhuvat</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Suodata tilan mukaan</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Avaimet käyttävät nykyisiä tili-osioksesi oikeuksia.</value>
   </data>
@@ -72,6 +105,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Hallitse julkaisuvaltuuksia ja tarkastele niiden käyttöä.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Hallinnoi julkaisutunnuksia, seuraa käyttöä ja ohjaa avainten vanhenemista.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Eniten kutsuja</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Nimi / avain</value>
   </data>
@@ -80,6 +119,15 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Uusi avain</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Uusimmat ensin</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Seuraava</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Yhtään API-avainta ei vastaaja nykyiseen suodattimeen.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Ei vielä API-avaimia.</value>
@@ -90,8 +138,17 @@
   <data name="No publications recorded" xml:space="preserve">
     <value>Ei julkaisuja kirjattu</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Edellinen</value>
+  </data>
   <data name="Publications" xml:space="preserve">
     <value>Julkaisut</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Julkaistut paketit</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Viimeksi käytetty</value>
   </data>
   <data name="Requests" xml:space="preserve">
     <value>Pyyntöjä</value>
@@ -99,14 +156,29 @@
   <data name="Revoke" xml:space="preserve">
     <value>Peruuta</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Hae API-avaimia</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Hae nimeä tai pakettia...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Järjestä API-avaimet</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Tilastot kattavat olemassa olevat avaimet käyttöseurannan käyttöönoton jälkeen. Pyyntöjen määrä lukee onnistuneet todennukset; julkaisujen määrä lukee uudet tallennetut pakettiversiot.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Tila / Vapautumisaika</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Tila / vanheneminen</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Onnistuneet julkaisut</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Kutsujen kokonaismäärä</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Käytä</value>
