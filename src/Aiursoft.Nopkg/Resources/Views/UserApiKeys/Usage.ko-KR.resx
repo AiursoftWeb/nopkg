@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API 키가 생성되었습니다!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API 키</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API 키로 돌아가기</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>npm 레지스트리 설정</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>복사</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>편집</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>만료됨</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>만료</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>만료 임박</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>키 접두사</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>마지막 사용</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>만료 없음</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>지금 새 API 키를 복사하세요. 다시 볼 수 없습니다!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>로컬 npm 클라이언트를 이 레지스트리에 한 번만 지정하면 설치 요청이 해당 레지스트리에서 처리됩니다.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>npm으로 게시</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>NOPKG_TOKEN을 저장한 키로 설정한 후, 이 항목을 개인 npm 구성에 추가하세요.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>1회만 표시</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>키를 소스 컨트롤에 커밋하는 대신 마스킹된 CI 시크릿으로 저장하세요.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>이 비밀 키를 비밀번호 관리자나 CI 시크릿 저장소에 저장하세요.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>사용량</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / 환경 변수에서 사용</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>이 키를 사용하여 이 패키지 레지스트리에서 npm CLI 또는 CI 파이프라인을 인증하세요.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>새로운 API 키</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>새로운 키</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0}회 호출</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0}개 게시</value>
   </data>
 
 </root>

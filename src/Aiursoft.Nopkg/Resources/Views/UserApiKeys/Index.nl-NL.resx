@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Actieve sleutels</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Geverifieerde aanvragen</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Filters wissen</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Nieuwe sleutel maken</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Maak een persoonlijke API-sleutel aan om npm-pakketten te publiceren met de machtigingen van uw account.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Maak een persoonlijke sleutel om pakketten te publiceren met de rechten van je account.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Maak aparte sleutels per machine of pipeline en draai ze regelmatig door. U kunt de vervaldatum van elke sleutel aanpassen (tot 100 jaar) zonder het geheim te wijzigen.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Maak je eerste sleutel</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Verloopt</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Binnenkort verlopen</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Binnenkort verlopen</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filter op status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Sleutels gebruiken de machtigingen van uw huidige account.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Beheer publicatiegegevens en bekijk hoe deze worden gebruikt.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Beheer publicatiekredenties, monitor gebruik en beheer verlopen sleutels.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Meeste aanroepen</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Naam / sleutel</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Nieuwe sleutel</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nieuwste eerst</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Geen API-sleutels komen overeen met uw huidige filter.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Nog geen API-sleutels.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publicaties</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Gepubliceerde pakketten</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Recentelijk gebruikt</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Verzoeken</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Intrekken</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Zoek API-sleutels</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Zoek op naam of pakket...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sorteer API-sleutels</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistieken omvatten bestaande sleutels sinds het gebruikstracking werd ingeschakeld. Aantallen aanvragen tellen geslaagde authenticaties; publicaties tellen nieuw opgeslagen pakketversies.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Verloopt</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / vervaldatum</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Geslaagde publicaties</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Totaal aantal aanroepen</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Gebruiken</value>

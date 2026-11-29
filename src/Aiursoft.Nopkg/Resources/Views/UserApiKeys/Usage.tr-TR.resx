@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API Anahtarı Oluşturuldu!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API Anahtarları</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API Anahtarlarına Dön</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>npm Kayıt Defterini Yapılandır</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Kopyala</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Süresi Doldu</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Süresi Doluyor</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Son Kullanma Tarihi Doluyor</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Anahtar Öneki</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Son Kullanım</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Asla</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Süresiz</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Lütfen yeni API anahtarınızı şimdi kopyalayın. Tekrar göremeyeceksiniz!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>npm istemcinizi bir kez bu kayda yönlendirin; böylece kurulumlar bundan çözülür.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>npm ile Yayınla</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>NOPKG_TOKEN değerini kaydettiğiniz anahtara ayarlayın, ardından bu girdiyi özel npm yapılandırmanıza ekleyin.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Bir Kez Gösterildi</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Anahtarı kaynak koduna eklemek yerine maskelenmiş bir CI gizli değeri olarak saklayın.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Bu gizli anahtarı şifre yöneticinize veya CI gizli anahtarlar kasenize kaydedin.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Kullanım</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / Ortam Değişkenlerinde Kullanım</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Bu anahtarı, bu paket kaydıyla npm CLI veya CI hatlarıyla kimlik doğrulama yapmak için kullanın.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Yeni API Anahtarınız</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Yeni anahtarınız</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} çağrı</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} yayını</value>
   </data>
 
 </root>

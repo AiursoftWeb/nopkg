@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Clients, die diesen Schlüssel verwenden, verlieren den Zugriff.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Widerruf bestätigen</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Abgelaufen</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Läuft ab</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Schlüsselpräfix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zuletzt verwendet</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Kein Ablaufdatum</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Deaktivieren Sie diese Anmeldeinformation dauerhaft, damit sie nicht mehr zur Authentifizierung verwendet werden kann.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>API-Schlüssel widerrufen</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Schlüssel widerrufen</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Diese Aktion kann nicht rückgängig gemacht werden. Clients und Pipelines, die diesen Schlüssel verwenden, verlieren sofort den Zugriff.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Gesamtanfragen</value>
   </data>
 
 </root>

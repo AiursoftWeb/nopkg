@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>تم إنشاء مفتاح API!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>مفاتيح API</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>العودة إلى مفاتيح API</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>إعداد مستودع npm</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>نسخ</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>منتهي الصلاحية</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>ينتهي</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>قريب من الانتهاء</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>بادئة المفتاح</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>آخر استخدام</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>أبدًا</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>بدون انتهاء</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>يرجى نسخ مفتاح API الجديد الخاص بك الآن. لن تتمكن من رؤيته مرة أخرى!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>وجّه عميل npm المحلي إلى هذا السجل مرة واحدة حتى يتم حل التثبيتات منه.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>النشر باستخدام npm</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>اضبط NOPKG_TOKEN على المفتاح المحفوظ لديك، ثم أضف هذا الإدخال إلى إعدادات npm الخاصة بك.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>يظهر مرة واحدة</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>احفظ المفتاح كسرّ CI مقنّع بدلاً من إضافته إلى نظام التحكم في المصدر.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>احفظ هذا السر في مدير كلمات المرور الخاص بك أو في خزينة أسرار CI.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>الاستخدام</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>الاستخدام في CI / متغيرات البيئة</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>استخدم هذا المفتاح للمصادقة على سطر أوامر npm أو خطوط CI مع سجل الحزم هذا.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>مفتاح API الجديد الخاص بك</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>مفتاحك الجديد</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} استدعاءات</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} نشرات</value>
   </data>
 
 </root>

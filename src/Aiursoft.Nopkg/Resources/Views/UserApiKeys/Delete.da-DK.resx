@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Annuller</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Klienter, der bruger denne nøgle, mister adgangen.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Bekræft ophævelse</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Udløber</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nøglepræfiks</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Sidst brugt</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Udløber ikke</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Deaktiver permanent denne legitimationsoplysning, så den ikke længere kan godkende.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>Fjern API-nøgle</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Opråbelig nøgle</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Denne handling kan ikke fortrydes. Kunder og pipelines, der bruger denne nøgle, vil øjeblikkeligt miste adgang.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Samlede opkald</value>
   </data>
 
 </root>

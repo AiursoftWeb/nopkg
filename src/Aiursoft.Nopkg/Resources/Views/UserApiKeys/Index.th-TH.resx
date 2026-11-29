@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>คีย์ที่ใช้งานอยู่</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>ทั้งหมด</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>คำขอที่ผ่านการยืนยันตัวตน</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>ล้างตัวกรอง</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>ปิด</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>สร้างคีย์ใหม่</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>สร้าง API key ส่วนตัวเพื่อเผยแพร่แพ็กเกจ npm โดยใช้สิทธิ์บัญชีของคุณ</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>สร้างคีย์ส่วนตัวเพื่อเผยแพร่แพ็กเกจด้วยสิทธิ์บัญชีของคุณ</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>สร้างคีย์แยกสำหรับแต่ละเครื่องหรือแต่ละสายการประมวลผล และหมุนเวียนคีย์อย่างสม่ำเสมอ คุณสามารถปรับระยะเวลาหมดอายุของคีย์ใดๆ ได้ (สูงสุด 100 ปี) โดยไม่ต้องเปลี่ยนคีย์ลับ</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>สร้างคีย์แรกของคุณ</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>หมดอายุ</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>กำลังจะหมดอายุ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>ใกล้หมดอายุเร็วที่สุด</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>กรองตามสถานะ</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>คีย์จะใช้งานสิทธิ์ปัจจุบันของบัญชีคุณ</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>จัดการข้อมูลรับรองการเผยแพร่และดูวิธีใช้งาน</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>จัดการข้อมูลรับรองการเผยแพร่ ติดตามการใช้งาน และควบคุมอายุการใช้งานของคีย์</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>จำนวนการเรียกใช้มากที่สุด</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>ชื่อ / คีย์</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>คีย์ใหม่</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>ใหม่ล่าสุดก่อน</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>ไม่มีคีย์ API ที่ตรงกับตัวกรองปัจจุบันของคุณ</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>ยังไม่มีคีย์ API</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>การเผยแพร่</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>แพ็กเกจที่เผยแพร่</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>ใช้ล่าสุด</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>คำขอ</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>เพิกถอน</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>ค้นหา API keys</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>ค้นหาชื่อหรือแพ็กเกจ...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>เรียงลำดับคีย์ API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>สถิติครอบคลุมคีย์ที่มีอยู่ตั้งแต่เปิดใช้งานการติดตามการใช้งาน จำนวนคำขอเป็นการนับการยืนยันตัวตนที่สำเร็จ; จำนวนการเผยแพร่เป็นการนับเวอร์ชันแพ็กเกจใหม่ที่จัดเก็บ</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>สถานะ / หมดอายุ</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>สถานะ / วันหมดอายุ</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>การเผยแพร่ที่สำเร็จ</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกทั้งหมด</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>ใช้</value>

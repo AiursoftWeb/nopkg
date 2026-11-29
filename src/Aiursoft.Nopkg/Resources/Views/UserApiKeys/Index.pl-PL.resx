@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktywne klucze</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Wszystkie</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Uwierzytelnione żądania</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Wyczyść filtry</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Utwórz nowy klucz</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Utwórz osobisty klucz API, aby publikować pakiety npm za pomocą uprawnień swojego konta.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Utwórz osobisty klucz, aby publikować pakiety z uprawnieniami swojego konta.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Utwórz osobne klucze dla każdej maszyny lub potoku i rotuj je regularnie. Możesz zmienić czas wygaśnięcia dowolnego klucza (do 100 lat) bez zmiany hasła.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Utwórz swój pierwszy klucz</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Wygasa</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Wygasające wkrótce</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najbliżej wygasające</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtruj według statusu</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Klucze używają uprawnień Twojego bieżącego konta.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Zarządzaj poświadczeniami publikacji i sprawdź, jak są wykorzystywane.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Zarządzaj poświadczeniami publikacji, monitoruj użycie i kontroluj wygasanie kluczy.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najwięcej wywołań</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Nazwa / klucz</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Nowy klucz</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnowsze pierwsze</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Żaden klucz API nie pasuje do bieżącego filtra.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Brak kluczy API.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publikacje</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Opublikowane pakiety</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Ostatnio używane</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Żądania</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Wycofaj</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Szukaj kluczy API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Szukaj nazwy lub pakietu...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortuj klucze API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statystyki obejmują istniejące klucze od momentu włączenia śledzenia użycia. Liczba żądań odnosi się do udanych uwierzytelnień; liczba publikacji odnosi się do nowo zapisanych wersji pakietów.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Wygasa</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / wygaśnięcie</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Udane publikacje</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Łączna liczba wywołań</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Użyj</value>

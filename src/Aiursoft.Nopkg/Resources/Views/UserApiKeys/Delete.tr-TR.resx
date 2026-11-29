@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>İptal</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Bu anahtarı kullanan istemciler erişimlerini kaybedecektir.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>İptali Onayla</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Dolmuş</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Son Kullanma Tarihi</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Anahtar Öneki</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Son Kullanım</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Asla</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Süresiz</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Bu kimlik bilgisini kalıcı olarak devre dışı bırakın, böylece bir daha kimlik doğrulaması yapamaz.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>API anahtarını iptal et</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Anahtarı Devre Dışı Bırak</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Bu işlem geri alınamaz. Bu anahtarı kullanan istemciler ve boru hatları derhal erişimlerini kaybeder.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Toplam Çağrı</value>
   </data>
 
 </root>

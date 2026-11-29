@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Chei active</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Toate</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Cereri autentificate</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Șterge filtrele</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Închide</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Creează cheie nouă</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Creați o cheie API personală pentru a publica pachete npm folosind permisiunile contului dumneavoastră.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Creați o cheie personală pentru a publica pachete cu permisiunile contului dumneavoastră.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Creați chei separate pentru fiecare mașină sau pipeline și rotiți-le periodic. Puteți ajusta durata de valabilitate a oricărei chei (până la 100 de ani) fără a modifica secretul.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Creați prima cheie</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Expiră</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expiră în curând</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Expiră cel mai curând</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrează după status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Cheile folosesc permisiunile contului dumneavoastră curent.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Gestiona credențialele de publicare și vezi cum sunt folosite.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Gestiona acreditările de publicare, monitorizează utilizarea și controlează expirarea cheilor.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Cel mai mare număr de apeluri</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Nume / cheie</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Cheie nouă</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Cele mai noi mai întâi</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nicio cheie API nu corespunde filtrului curent.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Nicio cheie API încă.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Publicații</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Pachete publicate</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Folosit recent</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>Cereri</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>Revocă</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Căutați chei API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Caută nume sau pachet...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortare chei API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statisticile acoperă cheile existente de la activarea urmării utilizării. Cererile numără autentificările reușite; publicările numără versiunile de pachet nou stocate.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Stare / Expirare</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Stare / expirare</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Publicații reușite</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total apeluri</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Folosește</value>

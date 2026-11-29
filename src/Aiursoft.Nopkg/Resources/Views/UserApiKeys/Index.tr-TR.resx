@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktif anahtarlar</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Kimlik doğrulanmış istekler</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Filtreleri Temizle</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Yeni Anahtar Oluştur</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Hesap yetkilerinizi kullanarak npm paketleri yayınlamak için kişisel bir API anahtarı oluşturun.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Hesap yetkilerinizle paket yayınlamak için kişisel bir anahtar oluşturun.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Her makine veya boru hattı için ayrı anahtarlar oluşturun ve bunları düzenli olarak döndürün. Gizli anahtarı değiştirmeden herhangi bir anahtarın son kullanma süresini (100 yıla kadar) ayarlayabilirsiniz.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>İlk anahtarınızı oluşturun</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Süresi Doluyor</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Sonlanıyor</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>En Yakın Süresi Dolan</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Duruma göre filtrele</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Anahtarlar, mevcut hesap yetkilerinizi kullanır.</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Yayın kimlik bilgilerini yönetin ve bunların nasıl kullanıldığını görüntüleyin.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Yayın kimlik bilgilerini yönetin, kullanımı izleyin ve anahtar sona erme süresini kontrol edin.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>En Çok Çağrı</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Ad / anahtar</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Yeni anahtar</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>En Yeniler Önce</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>API anahtarlarınız mevcut filtrenizle eşleşmiyor.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Henüz API anahtarı yok.</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>Yayınlar</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Yayınlanan Paketler</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Son Kullanılan</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>İstekler</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>İptal Et</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>API anahtarlarını ara</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Ad veya paket ara...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>API anahtarlarını sırala</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>İstatistikler, kullanım takibi etkinleştirildiğinden beri mevcut anahtarları kapsar. İstekler başarılı kimlik doğrulamaları sayılır; yayınlar yeni depolanan paket sürümlerini sayar.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Durum / Son Kullanma Tarihi</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Durum / son kullanma</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Başarılı yayınlar</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Toplam Çağrılar</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Kullan</value>

@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>ลูกค้าที่ใช้คีย์นี้จะสูญเสียการเข้าถึง</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>ยืนยันการเพิกถอน</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>ส่วนหัวของคีย์</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>ครั้งสุดท้ายที่ใช้</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>ไม่มีวันหมดอายุ</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>ปิดใช้งานข้อมูลรับรองนี้อย่างถาวรเพื่อให้ไม่สามารถยืนยันตัวตนได้อีกต่อไป</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>เพิกถอน API key</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>เพิกถอนคีย์</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>การดำเนินการนี้ไม่สามารถย้อนกลับได้ 客户端และ管道ที่ใช้คีย์นี้จะสูญเสียการเข้าถึงทันที</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกทั้งหมด</value>
   </data>
 
 </root>

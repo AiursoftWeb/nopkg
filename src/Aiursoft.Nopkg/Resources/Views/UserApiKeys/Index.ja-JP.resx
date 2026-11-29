@@ -36,11 +36,29 @@
   <data name="Active keys" xml:space="preserve">
     <value>有効なキー</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>認証済みリクエスト</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>フィルターをクリア</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>新しいキーを作成</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>アカウントの権限を使用してnpmパッケージを公開するための個人用APIキーを作成します。</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>アカウントの権限を使用してパッケージを公開するための個人用キーを作成してください。</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>マシンやパイプラインごとに個別のキーを作成し、定期的にローテーションしてください。シークレットを変更することなく、任意のキーの有効期限（最大100年）を調整できます。</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>最初のキーを作成</value>
@@ -60,6 +78,15 @@
   <data name="Expires" xml:space="preserve">
     <value>有効期限</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>まもなく期限切れ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>最も先に期限切れ</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>ステータスでフィルター</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>キーは現在のアカウントの権限を使用します。</value>
   </data>
@@ -72,6 +99,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>公開資格情報の管理と使用状況の確認</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>公開認証情報を管理し、使用状況を監視して、キーの有効期限を制御します。</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>呼び出し回数順</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>名前 / キー</value>
   </data>
@@ -80,6 +113,12 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>新しいキー</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>新しい順</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>現在のフィルターに一致するAPIキーはありません。</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>まだAPIキーがありません。</value>
@@ -93,20 +132,41 @@
   <data name="Publications" xml:space="preserve">
     <value>公開数</value>
   </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>公開済みパッケージ</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
   <data name="Requests" xml:space="preserve">
     <value>リクエスト数</value>
   </data>
   <data name="Revoke" xml:space="preserve">
     <value>無効化</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>APIキーを検索</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>名前またはパッケージを検索...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>APIキーの並び替え</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>統計は使用状況トラッキングが有効化された時点以降の既存キーを対象としています。リクエストは成功した認証の数を、公開は新規に保存されたパッケージバージョンの数を示します。</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>ステータス / 有効期限</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>ステータス / 有効期限</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>正常に公開されたパッケージ数</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>総呼び出し数</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>使用</value>
