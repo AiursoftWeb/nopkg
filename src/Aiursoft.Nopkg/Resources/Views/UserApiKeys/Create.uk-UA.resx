@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 день</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 Місяць</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 тиждень</value>
+  </data>
+  <data name="1 year" xml:space="preserve">
     <value>1 рік</value>
   </data>
   <data name="10 years" xml:space="preserve">
     <value>10 років</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 років</value>
   </data>
   <data name="30 days" xml:space="preserve">
     <value>30 днів</value>
@@ -30,11 +42,29 @@
   <data name="7 days" xml:space="preserve">
     <value>7 днів</value>
   </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Назва, яка допоможе вам визначити, де використовується цей ключ.</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Скасувати</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Створити новий ключ API</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Термін дії</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Назва для зручності</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Згенеруйте особові облікові дані для публікації пакетів із правами вашого облікового запису.</value>
+  </data>
   <data name="Generate key" xml:space="preserve">
     <value>Згенерувати ключ</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Ключі автоматично прострочуються (максимально 100 років). Ви можете пізніше змінити час прострочення без обертання ключа.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Ніколи</value>
@@ -42,8 +72,14 @@
   <data name="New API key" xml:space="preserve">
     <value>Новий API-ключ</value>
   </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Деталі нового ключа</value>
+  </data>
   <data name="e.g. CI pipeline" xml:space="preserve">
     <value>напр., CI-конвеєр</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>напр. GitLab CI, Мій ноутбук</value>
   </data>
 
 </root>

@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API key updated.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API keys pagination</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Actions</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Close</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Column Sort</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Create New Key</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>Newest First</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>No API keys match your current filter.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>No publications recorded</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Publications</value>

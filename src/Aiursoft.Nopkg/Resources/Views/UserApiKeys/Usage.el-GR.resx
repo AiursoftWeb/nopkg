@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Δημιουργήθηκε κλειδί API!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>Κλειδιά API</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Επιστροφή στις κλειδιά API</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>Ρύθμιση μητρώου npm</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Αντιγραφή</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Εκληρωμένο</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Λήγει</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Λήγει σύντομα</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Πρόθεσμα κλειδιού</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Τελευταία χρήση</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ποτέ</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Χωρίς λήξη</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Παρακαλώ αντιγράψτε το νέο σας κλειδί API τώρα. Δεν θα μπορείτε να το ξαναδείτε!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>Κατευθύνετε το τοπικό σας npm client σε αυτό το registry μία φορά, ώστε οι εγκαταστάσεις να επιλύονται από αυτό.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>Δημοσίευση με npm</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>Ορίστε το NOPKG_TOKEN στην αποθηκευμένη σας κλειδιά, στη συνέχεια προσθέστε αυτή την εγγραφή στη ρύθμιση του ιδιωτικού σας npm.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Εμφανίζεται μία φορά</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Αποθηκεύστε το κλειδί ως μασκαρισμένο μυστικό CI αντί να το υποβάλετε στον έλεγχο έκδοσης.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Αποθηκεύστε αυτό το μυστικό στον διαχειριστή κωδικών πρόσβασης ή στο αμυντή μυστικών CI σας.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Χρήση</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Χρήση σε CI / Μεταβλητές Περιβάλλοντος</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Χρησιμοποιήστε αυτόν τον κλειδί για να ελέγξετε την ταυτότητα του npm CLI ή των γραμμών CI με αυτό το μητρώο πακέτων.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ο νέος σας κλειδί API</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Ο νέος σας κωδικός</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} κλήσεις</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} δημοσιεύσεις</value>
   </data>
 
 </root>

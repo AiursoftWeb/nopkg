@@ -18,17 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cancel" xml:space="preserve">
+      <data name="Active" xml:space="preserve">
+    <value>Активний</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Скасувати</value>
   </data>
   <data name="Clients using this key will lose access." xml:space="preserve">
     <value>Клієнти, які використовують цей ключ, втратять доступ.</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Підтвердити скасування</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Прострочено</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Термін дії</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Префікс ключа</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Останнє використання</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ніколи</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Безстроково</value>
+  </data>
+  <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
+    <value>Назавжди вимкніть цей обліковий запис, щоб він більше не міг виконувати аутентифікацію.</value>
   </data>
   <data name="Revoke API key" xml:space="preserve">
     <value>Відкликати API-ключ</value>
   </data>
   <data name="Revoke key" xml:space="preserve">
     <value>Відкликати ключ</value>
+  </data>
+  <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
+    <value>Цю дію неможливо скасувати. Клієнти та конвеєри, які використовують цей ключ, одразу втратять доступ.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Загальна кількість викликів</value>
   </data>
 
 </root>

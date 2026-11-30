@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API ključ je ažuriran.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginacija API ključeva</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Akcije</value>
   </data>
@@ -36,11 +39,32 @@
   <data name="Active keys" xml:space="preserve">
     <value>Aktivni ključevi</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Sve</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Autentificirani zahtjevi</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Očisti filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortiranje stupaca</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Kreiraj novi ključ</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Stvorite osobni API ključ za objavu npm paketa koristeći ovlasti svog računa.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Kreirajte osobni ključ za objavu paketa s ovlastima svog računa.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Kreirajte odvojene ključeve za svaki stroj ili cijev i redovito ih mijenjajte. Vrijeme istekanja bilo kojeg ključa možete prilagoditi (do 100 godina) bez promjene tajne.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Izradite svoju prvu ključ</value>
@@ -57,6 +81,15 @@
   <data name="Expired keys" xml:space="preserve">
     <value>Istečeni ključevi</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Istječe uskoro</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najprije istječe</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtriraj po statusu</value>
+  </data>
   <data name="Last published package" xml:space="preserve">
     <value>Zadnje objavljeno paket</value>
   </data>
@@ -65,6 +98,12 @@
   </data>
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Upravljajte vjerodajnicama za objavu i pogledajte kako se koriste.</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Upravljajte vjerodajnicama za objavu, pratite korištenje i kontrolirajte istek ključeva.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najviše poziva</value>
   </data>
   <data name="Name / key" xml:space="preserve">
     <value>Naziv / ključ</value>
@@ -75,14 +114,32 @@
   <data name="New key" xml:space="preserve">
     <value>Novi ključ</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnovije prvo</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Sljedeće</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nijedan API ključ ne odgovara vašem trenutnom filteru.</value>
+  </data>
   <data name="No expiration" xml:space="preserve">
     <value>Bez isteka</value>
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Nema zabilježenih objava</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Prethodna</value>
+  </data>
   <data name="Publications" xml:space="preserve">
     <value>Objave</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Objavljene pakete</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Nedavno korišteno</value>
   </data>
   <data name="Requests" xml:space="preserve">
     <value>Zahtjevi</value>
@@ -90,14 +147,29 @@
   <data name="Revoke" xml:space="preserve">
     <value>Opozovi</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Pretraži API ključeve</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Pretraži ime ili paket...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Poredaj API ključeve</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistike obuhvaćaju postojeće ključeve od trenutka kada je praćenje upotrebe omogućeno. Zahtjevi broje uspješne autentikacije; publikacije broje novo pohranjene verzije paketa.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Istječe</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / istek</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Uspješne objave</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Ukupni pozivi</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Koristi</value>

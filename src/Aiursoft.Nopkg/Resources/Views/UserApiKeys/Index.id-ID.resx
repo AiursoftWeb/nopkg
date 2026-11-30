@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>Kunci API diperbarui.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Navigasi halaman kunci API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Aksi</value>
   </data>
@@ -36,11 +39,32 @@
   <data name="Active keys" xml:space="preserve">
     <value>Kunci aktif</value>
   </data>
+  <data name="All" xml:space="preserve">
+    <value>Semua</value>
+  </data>
   <data name="Authenticated requests" xml:space="preserve">
     <value>Permintaan terautentikasi</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Hapus Filter</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Urutan Kolom</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Buat Kunci Baru</value>
+  </data>
+  <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
+    <value>Buat kunci API pribadi untuk menerbitkan paket npm menggunakan izin akun Anda.</value>
+  </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>Buat kunci pribadi untuk menerbitkan paket dengan izin akun Anda.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Buat kunci terpisah untuk setiap mesin atau pipeline dan putar secara teratur. Anda dapat menyesuaikan waktu kedaluwarsa kunci mana pun (hingga 100 tahun) tanpa mengubah rahasia.</value>
   </data>
   <data name="Create your first key" xml:space="preserve">
     <value>Buat kunci pertama Anda</value>
@@ -60,6 +84,15 @@
   <data name="Expires" xml:space="preserve">
     <value>Berakhir</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Kedaluwarsa Tercepat</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filter berdasarkan status</value>
+  </data>
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>Kunci menggunakan izin akun Anda saat ini.</value>
   </data>
@@ -72,6 +105,12 @@
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
     <value>Kelola kredensial penerbitan dan lihat bagaimana kredensial tersebut digunakan.</value>
   </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Kelola kredensial penerbitan, pantau penggunaan, dan kendalikan kedaluwarsa kunci.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Panggilan Terbanyak</value>
+  </data>
   <data name="Name / key" xml:space="preserve">
     <value>Nama / kunci</value>
   </data>
@@ -80,6 +119,15 @@
   </data>
   <data name="New key" xml:space="preserve">
     <value>Kunci baru</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Terbaru Pertama</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Tidak ada kunci API yang cocok dengan filter Anda saat ini.</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>Belum ada kunci API.</value>
@@ -90,8 +138,17 @@
   <data name="No publications recorded" xml:space="preserve">
     <value>Tidak ada publikasi yang tercatat</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
   <data name="Publications" xml:space="preserve">
     <value>Publikasi</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Paket Terbit</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Baru Saja Digunakan</value>
   </data>
   <data name="Requests" xml:space="preserve">
     <value>Permintaan</value>
@@ -99,14 +156,29 @@
   <data name="Revoke" xml:space="preserve">
     <value>Cabut</value>
   </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Cari kunci API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Cari nama atau paket...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Urutkan kunci API</value>
+  </data>
   <data name="Statistics cover existing keys since usage tracking was enabled. Requests count successful authentications; publications count newly stored package versions." xml:space="preserve">
     <value>Statistik mencakup kunci yang ada sejak pelacakan penggunaan diaktifkan. Permintaan menghitung autentikasi yang berhasil; publikasi menghitung versi paket baru yang disimpan.</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Kedaluwarsa</value>
   </data>
   <data name="Status / expiration" xml:space="preserve">
     <value>Status / kedaluwarsa</value>
   </data>
   <data name="Successful publications" xml:space="preserve">
     <value>Publikasi Berhasil</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Panggilan</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Gunakan</value>

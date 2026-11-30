@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>อัปเดตคีย์ API แล้ว</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>การแบ่งหน้าของคีย์ API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>การดำเนินการ</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>ปิด</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>เรียงลำดับคอลัมน์</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>สร้างคีย์ใหม่</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>ใหม่ล่าสุดก่อน</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>ถัดไป</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>ไม่มีคีย์ API ที่ตรงกับตัวกรองปัจจุบันของคุณ</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>ไม่มีการบันทึกการเผยแพร่</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>ก่อนหน้า</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>การเผยแพร่</value>

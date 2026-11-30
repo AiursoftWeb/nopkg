@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API-nøgle oprettet!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API-nøgler</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Tilbage til API-nøgler</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>Konfigurér npm-registreringsdatabase</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Kopiér</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Udløbet</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Udløber</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nøglepræfix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Senest brugt</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Udløber ikke</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Kopiér din nye API-nøgle nu. Du vil ikke kunne se den igen!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>Peger din lokale npm-klient mod dette registry én gang, så installeringer hentes fra det.</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>Udgiv med npm</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>Sæt NOPKG_TOKEN til din gemte nøgle og tilføj derefter denne post til din private npm-konfiguration.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Vist én gang</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Gem nøglen som en maskeret CI-hemmelighed i stedet for at committe den til kildekontrol.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Gem dette hemmelige nøgle i din adgangskodeadministrator eller dit CI-hemmelighedsvault.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Brug</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Brug i CI / miljøvariable</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Brug denne nøgle til at autentificere npm CLI eller CI-pipelines med dette pakke-register.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Din nye API-nøgle</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Din nye nøgle</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} opkald</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} publikationer</value>
   </data>
 
 </root>

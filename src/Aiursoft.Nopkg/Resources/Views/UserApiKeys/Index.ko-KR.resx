@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API 키가 업데이트되었습니다.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API 키 페이지네이션</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>조치</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>닫기</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>열 정렬</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>새 키 생성</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>최신순</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>다음</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>현재 필터와 일치하는 API 키가 없습니다.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>게시물이 없습니다</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>이전</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>게시물</value>

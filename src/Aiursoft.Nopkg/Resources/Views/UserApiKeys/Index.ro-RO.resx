@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>Cheia API a fost actualizată.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginare chei API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Acțiuni</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Închide</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortare pe coloană</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Creează cheie nouă</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>Cele mai noi mai întâi</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Următorul</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>Nicio cheie API nu corespunde filtrului curent.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Nicio publicare înregistrată</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Anterior</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Publicații</value>

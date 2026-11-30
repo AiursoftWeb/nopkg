@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>API 密钥已更新。</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API 密钥分页</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>关闭</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>列排序</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>创建新密钥</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>最新优先</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>下一页</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>没有 API 密钥与当前筛选条件匹配。</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>未记录任何发布</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一页</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>发布</value>

@@ -27,6 +27,9 @@
   <data name="API key updated." xml:space="preserve">
     <value>Clé API mise à jour.</value>
   </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Pagination des clés API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Actions</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Close" xml:space="preserve">
     <value>Fermer</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Tri par colonne</value>
   </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Créer une nouvelle clé</value>
@@ -117,6 +123,9 @@
   <data name="Newest First" xml:space="preserve">
     <value>Plus récentes d&apos;abord</value>
   </data>
+  <data name="Next" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
   <data name="No API keys match your current filter." xml:space="preserve">
     <value>Aucune clé API ne correspond à votre filtre actuel.</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="No publications recorded" xml:space="preserve">
     <value>Aucune publication enregistrée</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Précédent</value>
   </data>
   <data name="Publications" xml:space="preserve">
     <value>Publications</value>

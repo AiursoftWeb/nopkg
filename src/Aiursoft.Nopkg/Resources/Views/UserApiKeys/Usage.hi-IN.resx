@@ -18,14 +18,53 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API कुंजी बन गई!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API कुंजियाँ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API कीसों पर वापस जाएं</value>
+  </data>
+  <data name="Configure npm Registry" xml:space="preserve">
+    <value>npm रजिस्ट्री कॉन्फ़िगर करें</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>कॉपी</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>संपादित करें</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>समय समाप्त</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>समाप्ति</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>जल्द समाप्त हो रहा है</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>की प्रीफिक्स</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>कभी नहीं</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>कोई समाप्ति नहीं</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>कृपया अपना नया API की अभी कॉपी करें। आप इसे फिर से नहीं देख पाएंगे!</value>
+  </data>
+  <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
+    <value>इंस्टॉल के इस रिजिस्ट्री से रिज़ॉल्व होने के लिए, अपने लोकल npm क्लाइंट को एक बार इस रिजिस्ट्री की ओर पॉइंट करें।</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>npm के साथ प्रकाशित करें</value>
@@ -39,8 +78,35 @@
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
     <value>NOPKG_TOKEN को आपके सहेजे गए कुंजी से सेट करें, फिर इस प्रविष्टि को अपने निजी npm विन्यास में जोड़ें।</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>एक बार दिखाया गया</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>सोर्स कंट्रोल में कमिट करने के बजाय, कुंजी को एक मास्क्ड CI सीक्रेट के रूप में स्टोर करें।</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>इस रहस्य को अपने पासवर्ड मैनेजर या CI रहस्य भंडार में संग्रहीत करें।</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>उपयोग</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / पर्यावरण चरों में उपयोग करें</value>
+  </data>
+  <data name="Use this key to authenticate npm CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>इस पैकेज रजिस्ट्री के साथ npm CLI या CI पाइपलाइन्स की प्रमाणीकरण के लिए इस कुंजी का उपयोग करें।</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>आपकी नई API कुंजी</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>आपकी नई कुंजी</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} कॉल</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} प्रकाशित</value>
   </data>
 
 </root>

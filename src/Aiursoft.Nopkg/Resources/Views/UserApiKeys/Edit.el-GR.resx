@@ -18,11 +18,26 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A name to help you identify where this key is used." xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 Έτος</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Χρόνια</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 Χρόνια</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 Ημέρες</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
     <value>Ένα όνομα για να σας βοηθήσει να εντοπίσετε πού χρησιμοποιείται αυτό το κλειδί.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
   </data>
   <data name="Edit API key" xml:space="preserve">
     <value>Επεξεργασία κλειδιού API</value>
@@ -30,14 +45,41 @@
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
     <value>Εισάγετε μια ώρα UTC ή αφήστε το κενό για να μην έχει λήξη.</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Ώρα λήξης</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Η ημερομηνία λήξης είναι υποχρεωτική και δεν μπορεί να υπερβαίνει τα 100 χρόνια από τώρα.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Φιλικά Όνομα</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Πρόθεμα κλειδιού</value>
+  </data>
   <data name="Key details" xml:space="preserve">
     <value>Λεπτομέρειες κλειδιού</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Τελευταία χρήση</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ποτέ</value>
   </data>
   <data name="Save changes" xml:space="preserve">
     <value>Αποθήκευση αλλαγών</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
     <value>Η αποθήκευση διατηρεί το ίδιο κλειδί. Οι εφαρμογές δεν χρειάζεται να ενημερώσουν τα διαπιστευτήριά τους.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Σύνολο Κλήσεων</value>
+  </data>
+  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Ενημερώστε το φιλικά κατανοητό όνομα ή τον χρόνο λήξης του κλειδιού χωρίς να περιστρέψετε το απόρρητο.</value>
+  </data>
+  <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
+    <value>π.χ. GitLab CI, Το Λαπτόπ μου</value>
   </data>
 
 </root>
