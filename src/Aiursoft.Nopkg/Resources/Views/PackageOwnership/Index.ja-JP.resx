@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>オーナーを割り当てる</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>社内</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>内部バージョン</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>ミラー</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>次へ</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>パッケージを検索</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未割当</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>未割り当てのみ</value>

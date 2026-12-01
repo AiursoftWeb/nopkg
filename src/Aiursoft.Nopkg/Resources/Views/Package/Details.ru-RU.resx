@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Устаревшая версия</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Зависимости для разработки</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Установить эту версию</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Внутренний</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Внутренняя версия</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Лицензия</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Ссылки</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Зеркало</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Далее</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>В метаданных этого пакета не было включено README.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Не указано</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Необязательные зависимости</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Обзор</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Доступ к пакету не одобрен</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Детали пакета</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Информация о пакете</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Информация о пакете недоступна</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Метаданные пакета</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Пакет не найден</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Источник пакета</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Пакеты в этом реестре, которые объявляют зависимость от этого пакета (runtime, peer или optional). Это не список проектов или количества загрузок.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Страница {0} из {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Сопутствующие зависимости</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Предыдущая</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Реестр</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Зависимости времени выполнения</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Выбрать версию</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Эта команда использует данный реестр явно. Доступ к пакетам осуществляется в соответствии с текущей политикой реестра.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Доступ к этому пакету ограничен политикой реестра.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>В этой версии не объявлены зависимости пакетов.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Эта версия не содержит ни одной зависимости времени выполнения.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Повторите попытку позже или вернитесь в каталог пакетов.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Зеркало вышестоящего реестра</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Используется в</value>

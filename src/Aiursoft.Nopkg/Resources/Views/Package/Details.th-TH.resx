@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>เวอร์ชันที่ไม่ได้ใช้อีกต่อไป</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>การพึ่งพาสำหรับการพัฒนา</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>ติดตั้งเวอร์ชันนี้</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>ภายใน</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>การเปิดตัวภายใน</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>ใบอนุญาต</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>ลิงก์</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>มิเรอร์</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>ถัดไป</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>ไม่มีไฟล์ readme รวมอยู่ในเมตาดาตาของแพ็กเกจนี้</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>ไม่ได้ระบุ</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>การพึ่งพาทางเลือก</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>ภาพรวม</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>การเข้าถึงแพ็กเกจไม่ได้รับการอนุมัติ</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>รายละเอียดแพ็กเกจ</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>ข้อมูลแพ็กเกจ</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>ข้อมูลแพ็กเกจไม่สามารถใช้งานได้</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>ข้อมูลเมทาดาทาของแพ็กเกจ</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>ไม่พบแพ็กเกจ</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>แหล่งที่มาของแพ็กเกจ</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>แพ็กเกจในรีเจสทรีนี้ที่ประกาศการพึ่งพาแบบรันไทม์ พียร์ หรือออปชันนัล ต่อแพ็กเกจนี้ รายการนี้ไม่ใช่รายการของโปรเจกต์หรือจำนวนดาวน์โหลด</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>หน้า {0} จาก {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>การพึ่งพาแบบเพียร์</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>ก่อนหน้า</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>รีจิสทรี</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>การขึ้นชื่ออ้างอิงขณะทำงาน</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>เลือกเวอร์ชัน</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>คำสั่งนี้ใช้รีจิสทรีนี้โดยเฉพาะ การเข้าถึงแพ็กเกจจะปฏิบัติตามนโยบายรีจิสทรีปัจจุบัน</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>แพ็กเกจนี้ถูกจำกัดโดยนโยบายของรีจิสทรี</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>เวอร์ชันนี้ไม่มีการประกาศการพึ่งพาแพ็กเกจ</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>เวอร์ชันนี้ไม่มีการประกาศการพึ่งพาขณะรันไทม์</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>ลองใหม่อีกครั้งในภายหลังหรือกลับไปยังแคตตาล็อกแพ็กเกจ</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>มิเรอร์ต้นทาง</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>ถูกใช้งานโดย</value>

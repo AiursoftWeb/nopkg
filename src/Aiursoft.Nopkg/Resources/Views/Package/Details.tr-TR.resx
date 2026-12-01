@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Eskimiş sürüm</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Geliştirme bağımlılıkları</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Bu sürümü yükleyin</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Dahili</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Dahili sürüm</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Lisans</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Bağlantılar</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Ayna</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Sonraki</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Bu paketin metaverisinde okuma benzeri bir dosya bulunmamaktadır.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Bulunamadı</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>İsteğe bağlı bağımlılıklar</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Genel Bakış</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Pakete erişim onaylanmadı</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Paket ayrıntıları</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Paket bilgileri</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Paket bilgileri kullanılamıyor</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Paket meta verisi</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Paket bulunamadı</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Paket kaynağı</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Bu kayıt defterinde, bu pakete çalışma zamanı, akran veya isteğe bağlı bir bağımlılık bildiren paketler. Bu, bir proje veya indirme sayısı listesi değildir.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>{0}. sayfa / {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Akran bağımlılıkları</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Önceki</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Kayıt Defteri</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Çalışma zamanı bağımlılıkları</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Sürümü seçin</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Bu komut, bu kayıt defterini açıkça kullanır. Paket erişimi, geçerli kayıt defteri politikasını izler.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Bu paket, kayıt defteri politikası tarafından kısıtlanmıştır.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Bu sürüm hiçbir paket bağımlılığı bildirmiyor.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Bu sürüm çalışma zamanı bağımlılığı belirtmez.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Daha sonra tekrar deneyin veya paket kataloğuna dönün.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Yukarıdan ayna</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Kullanıcıları</value>

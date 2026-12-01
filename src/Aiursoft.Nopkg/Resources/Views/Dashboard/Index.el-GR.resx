@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Ενσωματωμένη Διαχείριση Αρχείων</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Εσωτερική έκδοση</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Γνωστές εκδόσεις</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Επόμενο</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Δεν έχει παρέχεται περιγραφή.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Δεν έχουν αποθηκευτεί ακόμα πακέτα</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Πακέτα</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Σελίδα {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Προηγούμενη</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Ανθεκτικός Έλεγχος Ενοποίησης</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Η πρόσβαση S360 ισχύει για τα καθρέφτη πακέτα. Οι εσωτερικές εκδόσεις χρησιμοποιούν τα δικαιώματα του εκδότη.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Η εισαγωγή S360 είναι απενεργοποιημένη. Οι εσωτερικές εκδόσεις χρησιμοποιούν τα δικαιώματα του εκδότη.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Διαχείριση Προγραμματισμένων Εργασιών</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Δοκιμάστε ένα άλλο όνομα πακέτου ή διαγράψτε την αναζήτησή σας.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Καθρέφτης ανωτέρω</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Καλώς ορίσατε</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Γιατί να χρησιμοποιήσετε το Πρότυπο Aiursoft;</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} πακέτα σε αυτήν τη σελίδα</value>
   </data>
 
 </root>

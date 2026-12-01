@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>กำหนดเจ้าของ</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>ภายใน</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>เวอร์ชันภายใน</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>มิร์รอร์</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>ถัดไป</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>ค้นหาแพ็กเกจ</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>ยังไม่ได้กำหนด</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>เฉพาะที่ยังไม่ได้กำหนดเท่านั้น</value>

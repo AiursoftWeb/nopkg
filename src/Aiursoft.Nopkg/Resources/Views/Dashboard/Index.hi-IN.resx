@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>एकीकृत फ़ाइल प्रबंधन</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>आंतरिक रिलीज़</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>जाने गए संस्करण</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>अगला</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>कोई विवरण उपलब्ध नहीं है।</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>अभी तक कोई पैकेज कैश नहीं किया गया है</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>पैकेज</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>पृष्ठ {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>पिछला</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>दृढ़ एकीकरण परीक्षण</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 प्रवेश मिरर किए गए पैकेजों पर लागू होता है। आंतरिक रिलीज़ प्रकाशक की अनुमतियों का उपयोग करती हैं।</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 प्रवेश अक्षम है। आंतरिक रिलीज़ प्रकाशक अनुमतियों का उपयोग करते हैं।</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>योजित कार्य प्रबंधन</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>कोई अन्य पैकेज नाम आज़माएँ या अपनी खोज साफ़ करें।</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>अपस्ट्रीम मिरर</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>स्वागत है</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Aiursoft टेम्पलेट क्यों उपयोग करें?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>इस पेज पर {0} पैकेज</value>
   </data>
 
 </root>

@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Tildel ejer</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Interne versioner</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Spejling</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Næste</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Søg i pakker</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ikke tildelt</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Kun ikke tildelt</value>

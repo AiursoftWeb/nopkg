@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Eigentümer zuweisen</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Interne Versionen</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Spiegel</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Nächste</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Pakete durchsuchen</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nicht zugewiesen</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Nur nicht zugewiesen</value>

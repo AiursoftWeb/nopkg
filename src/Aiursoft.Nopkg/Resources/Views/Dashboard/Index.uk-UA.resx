@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Інтегроване управління файлами</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Внутрішній реліз</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Відомі версії</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Далі</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Опис не надано.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Ще немає пакетів у кеші</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Пакетів</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Сторінка {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Попередня</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Надійне тестування інтеграції</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Допуск S360 застосовується до дзеркальних пакетів. Внутрішні релізи використовують дозволи видавця.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Допуск S360 вимкнено. Внутрісні релізи використовують дозволи видавця.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Планування завдань</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Спробуйте іншу назву пакета або очистіть пошуковий запит.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Зеркало вгору</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Ласкаво просимо</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Чому варто використовувати шаблон Aiursoft?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} пакетів на цій сторінці</value>
   </data>
 
 </root>

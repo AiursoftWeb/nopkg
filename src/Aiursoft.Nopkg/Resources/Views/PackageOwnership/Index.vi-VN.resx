@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Gán chủ sở hữu</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Nội bộ</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Bản nội bộ</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Gương</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Tiếp theo</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Tìm kiếm gói</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Chưa gán</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Chỉ chưa gán</value>

@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Назначить владельца</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Внутренний</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Внутренние версии</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Зеркало</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Далее</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Поиск пакетов</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Не назначен</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Только без владельца</value>

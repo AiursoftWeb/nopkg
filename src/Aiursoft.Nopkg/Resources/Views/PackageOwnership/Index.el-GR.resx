@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Ορισμός ιδιοκτήτη</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Εσωτερικό</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Εσωτερικές εκδόσεις</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Καθρέπτης</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Επόμενη</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Αναζήτηση πακέτων</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Μη ανατεθειμένο</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Μόνο μη εκχωρημένα</value>

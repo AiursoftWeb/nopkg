@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Verouderde versie</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Ontwikkelingsafhankelijkheden</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Installeer deze versie</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Interne release</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Licentie</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Links</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Spiegel</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Volgende</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Er was geen readme opgenomen in de metadata van dit pakket.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Niet opgegeven</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Optionele afhankelijkheden</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Overzicht</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Toegang tot het pakket is niet goedgekeurd</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Pakketdetails</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Pakketinformatie</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Pakketinformatie is niet beschikbaar</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Pakketmetadata</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Pakket niet gevonden</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Bron van pakket</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pakketten in dit register die een runtime-, peer- of optionele afhankelijkheid van dit pakket declareren. Dit is geen lijst met projecten of downloadaantallen.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Pagina {0} van {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Peer-afhankelijkheden</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Vorige</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Register</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Runtime-afhankelijkheden</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Selecteer versie</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Dit commando gebruikt deze registratie expliciet. Pakkettoegang volgt het huidige registratiebeleid.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Dit pakket is beperkt door het registratiebeleid.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Deze versie declareert geen pakketafhankelijkheden.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Deze versie verklaart geen runtime-afhankelijkheden.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Probeer het later opnieuw of keer terug naar de pakketcatalogus.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Upstream mirror</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Gebruikt door</value>

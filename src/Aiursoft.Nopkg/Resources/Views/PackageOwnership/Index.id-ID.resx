@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Tugaskan pemilik</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Internal</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Versi internal</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Cermin</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Berikutnya</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Cari paket</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Tidak Ditugaskan</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Hanya yang tidak ditugaskan</value>

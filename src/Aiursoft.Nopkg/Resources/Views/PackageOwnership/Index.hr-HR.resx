@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Dodijeli vlasnika</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Unutarnje</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Unutarnje verzije</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Ogledalo</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Dalje</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Pretraži pakete</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nedodijeljeno</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Samo neprisvojeni</value>

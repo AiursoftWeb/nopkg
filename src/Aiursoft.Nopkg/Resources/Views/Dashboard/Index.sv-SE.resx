@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integrerad filhantering</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Intern släpp</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Kända versioner</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Nästa</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Ingen beskrivning tillhandahållen.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Inga paket har cachelagrats än</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Sida {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Föregående</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Robust integreringstestning</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360-tillträde gäller för speglade paket. Interna utgåvor använder publicerarrättigheter.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360-antagning är inaktiverad. Interna utgåvor använder utgivarens behörigheter.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Schemauppgiftshantering</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Prova ett annat paketnamn eller rensa din sökning.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Öppenvärldsspegel</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Välkommen</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Varför använda Aiursoft Nopkg?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} paket på den här sidan</value>
   </data>
 
 </root>

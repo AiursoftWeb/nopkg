@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Phiên bản đã ngừng hỗ trợ</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Phụ thuộc phát triển</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Cài đặt phiên bản này</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Nội bộ</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Bản phát hành nội bộ</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Giấy phép</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Liên kết</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Gương</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Tiếp theo</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Không có file readme nào được bao gồm trong metadata của gói này.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Chưa cung cấp</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Phụ thuộc tùy chọn</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Tổng quan</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Quyền truy cập gói chưa được phê duyệt</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Chi tiết gói</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Thông tin gói</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Thông tin gói không khả dụng</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Thông tin gói</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Không tìm thấy gói</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Nguồn gói</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Các gói trên registry này khai báo phụ thuộc runtime, peer hoặc tùy chọn vào gói này. Đây không phải là danh sách các dự án hoặc số lượt tải xuống.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Trang {0} trên {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Phụ thuộc đồng cấp</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Trước</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Registry</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Phụ thuộc thời gian chạy</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Chọn phiên bản</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Lệnh này sử dụng kho lưu trữ này một cách tường minh. Việc truy cập gói tuân theo chính sách kho lưu trữ hiện tại.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Gói này bị hạn chế bởi chính sách của registry.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Phiên bản này không khai báo phụ thuộc gói nào.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Phiên bản này không khai báo bất kỳ phụ thuộc thời gian chạy nào.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Hãy thử lại sau hoặc quay lại danh mục gói.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Gương thượng nguồn</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Được sử dụng bởi</value>

@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>मालिक सौंपें</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>आंतरिक</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>आंतरिक संस्करण</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>मिरर</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>अगला</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>पैकेज खोजें</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>अनुदत्त</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>केवल असाइन नहीं</value>

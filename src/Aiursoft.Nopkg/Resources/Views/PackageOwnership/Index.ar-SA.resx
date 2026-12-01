@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>تعيين المالك</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>داخلي</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>الإصدارات الداخلية</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>مرآة</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>التالي</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>البحث في الحزم</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>غير مُسند</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>غير المُسندة فقط</value>

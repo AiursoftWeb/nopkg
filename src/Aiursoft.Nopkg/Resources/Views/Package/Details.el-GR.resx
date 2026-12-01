@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Αποκρουσμένη έκδοση</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Εξαρτήσεις ανάπτυξης</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Εγκαταστήστε αυτή την έκδοση</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Εσωτερικό</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Εσωτερική έκδοση</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Άδεια</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Σύνδεσμοι</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Καθρέφτης</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Επόμενο</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Δεν συμπεριλήφθηκε readme στα μεταδεδομένα αυτού του πακέτου.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Δεν έχει παρέχεται</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Προαιρετικές εξαρτήσεις</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Επισκόπηση</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Η πρόσβαση στο πακέτο δεν έχει εγκριθεί</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Λεπτομέρειες πακέτου</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Πληροφορίες πακέτου</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Οι πληροφορίες πακέτου δεν είναι διαθέσιμες</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Μεταδεδομένα πακέτου</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Δεν βρέθηκε πακέτο</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Πηγή πακέτου</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Πακέτα σε αυτό το μητρώο που δηλώνουν εξάρτηση runtime, peer ή προαιρετική εξάρτηση σε αυτό το πακέτο. Αυτό δεν είναι ένα κατάλογος έργων ή αριθμών λήψεων.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Σελίδα {0} από {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Εξαρτήσεις συνοδών</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Προηγούμενο</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Μητρώο</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Εξαρτήσεις εκτέλεσης</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Επιλογή έκδοσης</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Αυτή η εντολή χρησιμοποιεί ρητά αυτό το μητρώο. Η πρόσβαση στα πακέτα ακολουθεί την τρέχουσα πολιτική μητρώου.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Αυτό το πακέτο περιορίζεται από την πολιτική του καταλόγου.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Αυτή η έκδοση δεν δηλώνει εξαρτήσεις πακέτων.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Αυτή η έκδοση δεν δηλώνει καμία εξάρτηση εκτέλεσης.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Δοκιμάστε ξανά αργότερα ή επιστρέψτε στον κατάλογο πακέτων.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Καθρέπτης ανωτέρω</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Χρησιμοποιείται από</value>

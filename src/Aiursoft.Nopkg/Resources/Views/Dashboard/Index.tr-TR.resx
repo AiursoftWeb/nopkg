@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Entegre Dosya Yönetimi</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Dahili sürüm</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Bilinen sürümler</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Sonraki</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Açıklama sağlanmadı.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Henüz önbelleğe alınmış paket yok</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Paketler</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Sayfa {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Önceki</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Güçlü Entegrasyon Testleri</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 kabulü aynalanan paketlere uygulanır. Dahili sürümler yayıncı izinlerini kullanır.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 kabulü devre dışıdır. Dahili sürümler yayıncı izinlerini kullanır.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Zamanlanmış Görev Yönetimi</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Başka bir paket adı deneyin veya aramanızı temizleyin.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Yukarı akış aynası</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Hoş Geldiniz</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Neden Aiursoft Nopkg Kullanmalısınız?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} paket bu sayfada</value>
   </data>
 
 </root>
