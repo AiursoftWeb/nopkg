@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Attribuer un propriétaire</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Interne</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Versions internes</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Miroir</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Suivant</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Rechercher des packages</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Non affecté</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Non affectés uniquement</value>

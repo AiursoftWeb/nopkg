@@ -51,14 +51,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Zastarjela verzija</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Ovisnosti za razvoj</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Instalirajte ovu verziju</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Unutarnji</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Unutarnje izdanje</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Licenca</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Poveznice</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Ogledalo</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Sljedeća</value>
@@ -72,8 +84,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>U metapodacima ovog paketa nije bila uključena readme datoteka.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Nije navedeno</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Opcionalne ovisnosti</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Pregled</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Pristup paketu nije odobren</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Detalji paketa</value>
@@ -81,14 +102,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Informacije o paketu</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Informacije o paketu nisu dostupne</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Metapodaci paketa</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Paket nije pronađen</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Izvor paketa</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Paketi u ovom registru koji deklariraju runtime, peer ili opcionalnu ovisnost o ovom paketu. Ovo nije popis projekata ili broja preuzimanja.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Stranica {0} od {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Peer ovisnosti</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Prethodna</value>
@@ -105,6 +138,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Registar</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Ovisnosti za radno vrijeme</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Izvor</value>
   </data>
@@ -114,8 +150,17 @@
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Naredba za instalaciju izričito odabire ovaj registar.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Ovaj paket je ograničen politikom registra.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Ova verzija ne deklarira nikakve ovisnosti paketa.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Pokušajte ponovno kasnije ili se vratite na katalog paketa.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Gornji odraz</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Koristi ga</value>

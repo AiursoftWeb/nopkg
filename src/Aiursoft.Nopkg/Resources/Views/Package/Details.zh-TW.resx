@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>已棄用版本</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>開發相依套件</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>安裝此版本</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>內部</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>內部發布</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>授權</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>連結</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>鏡像</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>下一頁</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>此套件的金屬資料中未包含說明文件。</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>未提供</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>選填相依項目</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>概觀</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>套件存取未獲核准</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>套件詳細資訊</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>套件資訊</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>套件資訊無法使用</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>套件中繼資料</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>找不到套件</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>套件來源</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>此登錄檔上宣告了對此套件具有執行時、同級或選用相依性的套件。這不是專案清單或下載次數統計。</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>第 {0} 頁，共 {1} 頁</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>同級相依套件</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>上一頁</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>登錄</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>執行階段相依項目</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>選擇版本</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>此指令明確使用此登錄項目。套件存取將遵循目前的登錄項目政策。</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>此套件受註冊表政策限制。</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>此版本未宣告任何套件相依性。</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>此版本未宣告任何執行階段相依性。</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>請稍後再試，或返回套件目錄。</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>上游鏡像</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>使用於</value>

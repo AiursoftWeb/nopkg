@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Geïntegreerd Bestandsbeheer</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Interne release</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Bekende versies</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Volgende</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Geen beschrijving beschikbaar.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Nog geen pakketten in de cache</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Pakketten</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Pagina {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Vorige</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Robuuste integratietests</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360-toelating is van toepassing op gespiegelde pakketten. Interne releases gebruiken uitgeversrechten.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360-toelating is uitgeschakeld. Interne releases gebruiken uitgeverrechten.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Geplande taakbeheer</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Probeer een andere pakketnaam of wis uw zoekopdracht.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Upstreamspiegel</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Welkom</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Waarom de Aiursoft Nopkg gebruiken?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} pakketten op deze pagina</value>
   </data>
 
 </root>

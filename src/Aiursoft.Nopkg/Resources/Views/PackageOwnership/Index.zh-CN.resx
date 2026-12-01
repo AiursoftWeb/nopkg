@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>分配所有者</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>内部</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>内部版本</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>镜像</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>下一页</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>搜索软件包</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未分配</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>仅未分配</value>

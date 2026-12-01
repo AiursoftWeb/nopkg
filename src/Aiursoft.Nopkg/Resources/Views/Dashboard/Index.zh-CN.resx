@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>集成文件管理</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>内部发布</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>已知版本</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>下一页</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>未提供描述。</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>尚未缓存任何软件包</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>软件包</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>第 {0} 页</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>上一页</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>强大的集成测试</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 准入适用于镜像软件包。内部发布使用发布者权限。</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 准入已禁用。内部发布使用发布者权限。</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>定时任务管理</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>尝试使用其他软件包名称或清除您的搜索条件。</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>上游镜像</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>欢迎</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>为何选择 Aiursoft 模板？</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>本页 {0} 个软件包</value>
   </data>
 
 </root>

@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Deprecated version</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Development dependencies</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Install this version</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Internal</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Internal release</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>License</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Links</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Mirror</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Next</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>No readme was included in this package&apos;s metadata.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Not provided</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Optional dependencies</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Overview</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Package access is not approved</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Package details</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Package information</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Package information is unavailable</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Package metadata</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Package not found</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Package source</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Peer dependencies</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Previous</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Registry</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Runtime dependencies</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Select version</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>This command uses this registry explicitly. Package access follows the current registry policy.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>This package is restricted by the registry policy.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>This version declares no package dependencies.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>This version declares no runtime dependencies.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Try again later or return to the package catalogue.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Upstream mirror</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Used by</value>

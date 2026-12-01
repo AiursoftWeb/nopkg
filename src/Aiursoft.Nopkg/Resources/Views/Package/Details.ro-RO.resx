@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Versiune depreciată</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Dependențe de dezvoltare</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Instalare acestei versiuni</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Lansare internă</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Licență</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Legături</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Oglindă</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Următoarea</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Nu a fost inclus niciun fișier readme în metadatele acestui pachet.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Nu a fost furnizat</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Dependențe opționale</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Prezentare generală</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Accesul la pachet nu este aprobat</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Detalii pachet</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Informații despre pachet</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Informațiile pachetului nu sunt disponibile</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Metadatele pachetului</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Pachetul nu a fost găsit</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Sursa pachetului</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pachete din acest registru care declară o dependență de runtime, peer sau opțională pentru acest pachet. Aceasta nu este o listă de proiecte sau de descărcări.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Pagina {0} din {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Dependențe peer</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Anterioară</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Registraru</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Dependențe de runtime</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Selectați versiunea</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Această comandă utilizează explicit acest registru. Accesul la pachete urmează politica actuală a registrului.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Acest pachet este restricționat de politica registrului.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Această versiune nu declară nicio dependență de pachete.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Această versiune nu declară nicio dependență de execuție.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Încercați din nou mai târziu sau reveniți la catalogul de pachete.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Oglindă upstream</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Folosit de</value>

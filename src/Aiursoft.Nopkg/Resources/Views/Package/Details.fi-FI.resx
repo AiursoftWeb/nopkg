@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Käytöstä poistettu versio</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Kehitysmääritykset</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Asenna tämä versio</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Sisäinen</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Sisäinen julkaisu</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Lisenssi</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Linkit</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Peili</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Seuraava</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>Readme-tiedostoa ei sisältynyt tämän paketin metatiedoissa.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Ei annettu</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Valinnaiset riippuvuudet</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Yleiskatsaus</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Paketin käyttöoikeus ei ole myönnetty</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Paketin tiedot</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Pakettitiedot</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Pakettitiedot eivät ole käytettävissä</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Paketin metatiedot</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Pakettia ei löydetty</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Paketin lähde</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Rekisterin paketit, jotka ilmoittavat tämän paketin ajonaikaisesta, vertais- tai valinnaisesta riippuvuudesta. Tämä ei ole projektien tai latausmäärien luettelo.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Sivu {0} / {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Vertaisriippuvuudet</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Edellinen</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Rekisteri</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Aikanaikaiset riippuvuudet</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Valitse versio</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Tämä komento käyttää tätä rekisteriä nimenomaisesti. Pakettien käyttöoikeus noudattaa voimassa olevaa rekisterikäytäntöä.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Tämä paketti on rajattu rekisterin käytännön mukaan.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Tämä versio ei ilmoita pakettiriippuvuuksia.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Tämä versio ei ilmoita mitään ajonaikaisia riippuvuuksia.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Yritä myöhemmin uudelleen tai palaa pakettikansioon.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Ylävirtapeili</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Käytössä</value>

@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>إدارة الملفات المتكاملة</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>الإصدار الداخلي</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>الإصدارات المعروفة</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>التالي</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>لم يتم تقديم وصف.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>لا توجد حزم مخزنة مؤقتًا بعد</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>الحزم</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>صفحة {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>السابق</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>اختبارات دمج قوية</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>تسري سياسة القبول S360 على الحزم المرآتية. تستخدم الإصدارات الداخلية أذونات الناشر.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>تم تعطيل الإدخال S360. تستخدم الإصدارات الداخلية أذونات الناشر.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>إدارة المهام المجدولة</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>جرّب اسم حزمة أخرى أو امسح البحث.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>مرآة المصدر</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>مرحباً</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>لماذا نستخدم قالب Aiursoft؟</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} حزم في هذه الصفحة</value>
   </data>
 
 </root>

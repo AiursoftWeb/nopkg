@@ -33,11 +33,17 @@
   <data name="Discover JavaScript packages. Find a version, explore its dependencies, and start building." xml:space="preserve">
     <value>Otkrijte JavaScript pakete. Pronađite verziju, istražite njegove ovisnosti i počnite graditi.</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Unutarnje izdanje</value>
+  </data>
   <data name="Mirror admission is unavailable. Internal releases remain available." xml:space="preserve">
     <value>Pristup ogledalu nije dostupan. Unutarnja izdanja ostaju dostupna.</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Dalje</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Nema opisa.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Još nema keširanih paketa</value>
@@ -63,8 +69,17 @@
   <data name="Packages" xml:space="preserve">
     <value>Paketi</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Stranica {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Prethodna</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 pristup se primjenjuje na zrcaljene pakete. Interni izdaci koriste dopuštenja izdavatelja.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>S360 odobrenje je onemogućeno. Unutarnja izdanja koriste dopuštenja izdavatelja.</value>
   </data>
   <data name="Search" xml:space="preserve">
     <value>Pretraži</value>
@@ -74,6 +89,12 @@
   </data>
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Pokušajte s drugim nazivom paketa ili očistite pretragu.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Gornji odraz</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} paketa na ovoj stranici</value>
   </data>
 
 </root>

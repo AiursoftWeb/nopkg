@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Manajemen File Terintegrasi</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Rilis internal</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Versi yang diketahui</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Berikutnya</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Tidak ada deskripsi yang disediakan.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Belum ada paket yang di-cache</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Halaman {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Sebelumnya</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Pengujian Integrasi yang Kuat</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Admission S360 berlaku untuk paket yang dicerminkan. Rilis internal menggunakan izin penerbit.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Admission S360 dinonaktifkan. Rilis internal menggunakan izin penerbit.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Manajemen Tugas yang Dijadwalkan</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Coba nama paket lain atau hapus pencarian Anda.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Cermin hulu</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Selamat datang</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Menggunakan Nopkg Aiursoft?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} paket di halaman ini</value>
   </data>
 
 </root>

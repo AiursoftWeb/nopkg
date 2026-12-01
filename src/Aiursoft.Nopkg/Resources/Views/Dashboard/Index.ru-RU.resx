@@ -129,6 +129,9 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Встроенная система управления файлами</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Внутренняя версия</value>
+  </data>
   <data name="Known versions" xml:space="preserve">
     <value>Известные версии</value>
   </data>
@@ -146,6 +149,9 @@
   </data>
   <data name="Next" xml:space="preserve">
     <value>Далее</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Описание не предоставлено.</value>
   </data>
   <data name="No packages cached yet" xml:space="preserve">
     <value>Пакеты ещё не кэшированы</value>
@@ -177,6 +183,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Пакеты</value>
   </data>
+  <data name="Page {0}" xml:space="preserve">
+    <value>Страница {0}</value>
+  </data>
   <data name="Previous" xml:space="preserve">
     <value>Предыдущая</value>
   </data>
@@ -191,6 +200,12 @@
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Надежное интеграционное тестирование</value>
+  </data>
+  <data name="S360 admission applies to mirrored packages. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Допуск S360 применяется к зеркалируемым пакетам. Для внутренних выпусков используются разрешения издателя.</value>
+  </data>
+  <data name="S360 admission is disabled. Internal releases use publisher permissions." xml:space="preserve">
+    <value>Приём S360 отключён. Для внутренних релизов используются разрешения издателя.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Планирование задач</value>
@@ -234,11 +249,17 @@
   <data name="Try another package name or clear your search." xml:space="preserve">
     <value>Попробуйте другое имя пакета или очистите поисковый запрос.</value>
   </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Зеркало вышестоящего репозитория</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Добро пожаловать</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
     <value>Зачем использовать шаблон Aiursoft?</value>
+  </data>
+  <data name="{0} packages on this page" xml:space="preserve">
+    <value>{0} пакетов на этой странице</value>
   </data>
 
 </root>

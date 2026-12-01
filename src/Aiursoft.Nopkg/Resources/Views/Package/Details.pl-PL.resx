@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>Wersja przestarzała</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>Zależności deweloperskie</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>Zainstaluj tę wersję</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Wewnętrzny</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Wewnętrzne wydanie</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>Licencja</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>Linki</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Lustro</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Następna</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>W metadanych tego pakietu nie było pliku readme.</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>Nie podano</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>Opcjonalne zależności</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>Przegląd</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>Dostęp do pakietu nie został zatwierdzony</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Szczegóły pakietu</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>Informacje o pakiecie</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>Informacje o pakiecie są niedostępne</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>Metadane pakietu</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>Pakiet nie został znaleziony</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Źródło pakietu</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pakiety w tym rejestrze, które deklarują zależność uruchomieniową, równorzędną (peer) lub opcjonalną od tego pakietu. To nie jest lista projektów ani liczby pobrań.</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Strona {0} z {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>Zależności równe</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Poprzednia</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>Rejestr</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>Zależności w czasie wykonywania</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>Wybierz wersję</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>Ta komenda jawnie używa tego rejestru. Dostęp do pakietów podlega bieżącej polityce rejestru.</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>Ten pakiet jest ograniczony przez politykę rejestru.</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>Ta wersja nie deklaruje zależności od pakietów.</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>Ta wersja nie deklaruje zależności w czasie wykonania.</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>Spróbuj ponownie później lub wróć do katalogu pakietów.</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Lustrzane odbicie z góry</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Używany przez</value>

@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>अवमूल्यता प्राप्त संस्करण</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>विकास निर्भरताएँ</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>इस संस्करण को इंस्टॉल करें</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>आंतरिक</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>आंतरिक रिलीज़</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>लाइसेंस</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>लिंक</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>मिरर</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>अगला</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>इस पैकेज के मेटाडेटा में कोई रीडमी शामिल नहीं था।</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>उपलब्ध नहीं</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>वैकल्पिक निर्भरताएँ</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>सारांश</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>पैकेज एक्सेस स्वीकृत नहीं है</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>पैकेज विवरण</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>पैकेज जानकारी</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>पैकेज जानकारी उपलब्ध नहीं है</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>पैकेज मेटाडेटा</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>पैकेज नहीं मिला</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>पैकेज स्रोत</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>इस रजिस्ट्री पर वे पैकेज जो इस पैकेज पर runtime, peer, या optional निर्भरता घोषित करते हैं। यह परियोजनाओं या डाउनलोड संख्याओं की सूची नहीं है।</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>पृष्ठ {0} / {1}</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>पीयर निर्भरताएँ</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>पिछला</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>रजिस्ट्री</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>रनटाइ निर्भरताएँ</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>संस्करण चुनें</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>यह कमांड इस रजिस्ट्री का स्पष्ट रूप से उपयोग करता है। पैकेज एक्सेस वर्तमान रजिस्ट्री नीति का पालन करता है।</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>यह पैकेज रजिस्ट्री नीति द्वारा प्रतिबंधित है।</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>इस संस्करण में कोई पैकेज निर्भरताएँ घोषित नहीं हैं।</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>यह संस्करण कोई रनटाइम निर्भरता घोषित नहीं करता है।</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>बाद में पुनः प्रयास करें या पैकेज कैटलॉग पर वापस जाएँ।</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>अपस्ट्रीम मिरर</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>किसके द्वारा उपयोग किया जाता है</value>

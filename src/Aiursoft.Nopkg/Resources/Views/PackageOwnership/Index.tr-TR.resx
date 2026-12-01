@@ -21,8 +21,14 @@
       <data name="Assign owner" xml:space="preserve">
     <value>Sahibi atayın</value>
   </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Dahili</value>
+  </data>
   <data name="Internal versions" xml:space="preserve">
     <value>Dahili sürümler</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>Ayna</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Sonraki</value>
@@ -53,6 +59,9 @@
   </data>
   <data name="Search packages" xml:space="preserve">
     <value>Paketleri ara</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Atanmamış</value>
   </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Yalnızca atanmamış</value>

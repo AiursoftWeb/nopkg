@@ -54,14 +54,26 @@
   <data name="Deprecated version" xml:space="preserve">
     <value>已弃用版本</value>
   </data>
+  <data name="Development dependencies" xml:space="preserve">
+    <value>开发依赖项</value>
+  </data>
   <data name="Install this version" xml:space="preserve">
     <value>安装此版本</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>内部</value>
+  </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>内部发布</value>
   </data>
   <data name="License" xml:space="preserve">
     <value>许可证</value>
   </data>
   <data name="Links" xml:space="preserve">
     <value>链接</value>
+  </data>
+  <data name="Mirror" xml:space="preserve">
+    <value>镜像</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>下一页</value>
@@ -75,8 +87,17 @@
   <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
     <value>此包的元数据中未包含 README 文件。</value>
   </data>
+  <data name="Not provided" xml:space="preserve">
+    <value>未提供</value>
+  </data>
+  <data name="Optional dependencies" xml:space="preserve">
+    <value>可选依赖项</value>
+  </data>
   <data name="Overview" xml:space="preserve">
     <value>概览</value>
+  </data>
+  <data name="Package access is not approved" xml:space="preserve">
+    <value>包访问未获批准</value>
   </data>
   <data name="Package details" xml:space="preserve">
     <value>包详情</value>
@@ -84,14 +105,26 @@
   <data name="Package information" xml:space="preserve">
     <value>软件包信息</value>
   </data>
+  <data name="Package information is unavailable" xml:space="preserve">
+    <value>包信息不可用</value>
+  </data>
   <data name="Package metadata" xml:space="preserve">
     <value>软件包元数据</value>
+  </data>
+  <data name="Package not found" xml:space="preserve">
+    <value>未找到软件包</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>包来源</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>在此注册表中声明了对该包具有运行时、同级或可选依赖关系的包。这不是项目列表或下载量统计。</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>第 {0} 页，共 {1} 页</value>
+  </data>
+  <data name="Peer dependencies" xml:space="preserve">
+    <value>对等依赖</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>上一页</value>
@@ -108,6 +141,9 @@
   <data name="Registry" xml:space="preserve">
     <value>注册表</value>
   </data>
+  <data name="Runtime dependencies" xml:space="preserve">
+    <value>运行时依赖</value>
+  </data>
   <data name="Select version" xml:space="preserve">
     <value>选择版本</value>
   </data>
@@ -123,11 +159,20 @@
   <data name="This command uses this registry explicitly. Package access follows the current registry policy." xml:space="preserve">
     <value>此命令显式使用此注册表。软件包访问遵循当前的注册表策略。</value>
   </data>
+  <data name="This package is restricted by the registry policy." xml:space="preserve">
+    <value>此包受注册表策略限制。</value>
+  </data>
   <data name="This version declares no package dependencies." xml:space="preserve">
     <value>此版本未声明任何包依赖项。</value>
   </data>
   <data name="This version declares no runtime dependencies." xml:space="preserve">
     <value>此版本未声明任何运行时依赖项。</value>
+  </data>
+  <data name="Try again later or return to the package catalog." xml:space="preserve">
+    <value>请稍后再试或返回软件包目录。</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>上游镜像</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>被使用于</value>
