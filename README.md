@@ -115,7 +115,7 @@ The application defaults are defined in [`src/Aiursoft.Nopkg/appsettings.json`](
     // When changing this value, also replace DefaultConnection with a connection string for that provider.
     "DbType": "Sqlite",
     // With Sqlite, this creates app.db in the process working directory and applies migrations at startup.
-    "DefaultConnection": "DataSource=app.db;Cache=Shared"
+    "DefaultConnection": "DataSource=app.db"
 
     // MySql requires a reachable server, database, user, and password. The application applies migrations at startup.
     // sudo docker run -d --name db -e MYSQL_RANDOM_ROOT_PASSWORD=true -e MYSQL_DATABASE=nopkg -e MYSQL_USER=nopkg -e MYSQL_PASSWORD=nopkg_password -p 3306:3306 hub.aiursoft.com/mysql
