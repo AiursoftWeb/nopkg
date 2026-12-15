@@ -226,7 +226,9 @@ The application defaults are defined in [`src/Aiursoft.Nopkg/appsettings.json`](
       // Separate minimum level for ASP.NET Core framework logs; Warning reduces routine request noise.
       "Microsoft.AspNetCore": "Warning",
       // Suppress routine EF Core SQL command logs to avoid log I/O bloat under load.
-      "Microsoft.EntityFrameworkCore.Database.Command": "Warning"
+      "Microsoft.EntityFrameworkCore.Database.Command": "Warning",
+      // Suppress routine S360 admission HTTP client logs while keeping warnings and errors.
+      "System.Net.Http.HttpClient.S360Admission": "Warning"
     },
     "Clickhouse": {
       // False: do not send logs to ClickHouse. True: create TableName at startup and send logs in batches.
