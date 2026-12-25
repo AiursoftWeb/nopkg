@@ -41,4 +41,17 @@ public class ErrorControllerTests : TestBase
         StringAssert.Contains(html, "href=\"/dashboard\"");
         Assert.IsFalse(html.Contains("href=\"/form-supplied\"", StringComparison.Ordinal));
     }
+
+    [TestMethod]
+    [DataRow("https://evil.example/phish")]
+    [DataRow("//evil.example/phish")]
+    [DataRow("javascript:alert(1)")]
+    public async Task ErrorPageRejectsNonLocalReturnUrl(string maliciousReturnUrl)
+    {
+        var encoded = Uri.EscapeDataString(maliciousReturnUrl);
+        using var response = await Http.GetAsync($"/Error/Code403?returnUrl={encoded}");
+        response.EnsureSuccessStatusCode();
+        var html = await response.Content.ReadAsStringAsync();
+        Assert.IsFalse(html.Contains(maliciousReturnUrl, StringComparison.OrdinalIgnoreCase));
+    }
 }
