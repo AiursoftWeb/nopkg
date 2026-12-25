@@ -22,7 +22,7 @@
             </span>
             <form asp-controller="Culture" asp-action="Set" method="post" asp-route-returnUrl="@(Context.Request.Path + Context.Request.QueryString)">
                 <label class="visually-hidden" for="landing-culture">@Localizer["Language"]</label>
-                <select id="landing-culture" name="culture" onchange="this.form.submit()" class="form-select form-select-sm">
+                <select id="landing-culture" name="culture" data-auto-submit="true" class="form-select form-select-sm">
                     @foreach (var culture in Aiursoft.WebTools.OfficialPlugins.LocalizationPlugin.SupportedCultures)
                     { <option value="@culture.Key" selected="@(culture.Key == Context.Features.Get<IRequestCultureFeature>()?.RequestCulture.Culture.Name)">@culture.Value</option> }
                 </select>
@@ -30,3 +30,4 @@
         </div>
     </div>
 </footer>
+<script src="~/scripts/auto-submit.js" asp-append-version="true"></script>
