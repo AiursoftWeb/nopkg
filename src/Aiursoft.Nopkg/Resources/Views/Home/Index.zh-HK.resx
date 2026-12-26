@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「Fire-and-forget」支援長時間執行的任務（例如電郵或AI），並配備用於佇列管理、平行處理及取消的GUI。</value>
   </data>
   <data name="01 / Connect your client" xml:space="preserve">
@@ -28,13 +27,13 @@
     <value>02 / 保持工作流程</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內建嘅角色存取控制（RBAC）系統，用於精細嘅權限管理。</value>
+    <value>內置基於角色的存取控制（RBAC）系統，用於精細的權限管理。</value>
   </data>
   <data name="A clear view of your registry, without leaving your browser." xml:space="preserve">
     <value>無需離開瀏覽器，即可清晰掌握您的註冊表。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>一個完整嘅用戶驗證同檔案管理解決方案，開箱即用。</value>
+    <value>一套完整的用戶驗證及個人檔案管理解決方案，開箱即用。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>一個完整的用戶身分驗證和個人資料管理解決方案。</value>
@@ -43,13 +42,13 @@
     <value>一個熟悉的工作環境</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>完全響應式佈局，喺桌面同流動裝置上都睇落好靚。</value>
+    <value>完全響應式佈局，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A home for your dependencies" xml:space="preserve">
     <value>你的依賴項之家</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="A package registry should fit into your work, from the first install to your next release." xml:space="preserve">
     <value>套件註冊表應融入您的工作流程，從首次安裝到下一次發佈。</value>
@@ -70,7 +69,7 @@
     <value>內建 Actuator 健康檢查端點</value>
   </data>
   <data name="Add this registry to your client configuration." xml:space="preserve">
-    <value>將此登錄項添加至您的用戶端配置。</value>
+    <value>將此註冊表新增至您的用戶端設定。</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>內置管理網站</value>
@@ -81,8 +80,8 @@
   <data name="Aiursoft Nopkg" xml:space="preserve">
     <value>Aiursoft Nopkg</value>
   </data>
-  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Nopkg 係我哋企業項目嘅不二之選！佢專為開發者打造，輕量之餘功能強大。我哋可以跳過所有驗證同用戶管理嘅樣板代碼。</value>
+  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+    <value>Aiursoft Nopkg 是我們企業項目的不二之選！它專為開發者打造，輕量且功能強大，讓我們省去所有驗證與用戶管理的樣板程式碼。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
@@ -124,7 +123,7 @@
     <value>自動 UTC/本地時間轉換</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化、人工智能驅動嘅翻譯，支援 28 種語言，助您拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動，AI驅動的28種語言翻譯。</value>
@@ -133,7 +132,7 @@
     <value>自動部署至 Docker Swarm 或 Kubernetes 集群。</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>自動同步 OpenID 權限。統一規則管理。</value>
+    <value>自動同步 OpenID 角色。統一規則管理。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
@@ -151,10 +150,10 @@
     <value>瀏覽套件</value>
   </data>
   <data name="Browse the catalog and find the packages your project needs." xml:space="preserve">
-    <value>瀏覽目錄，搵到你項目所需嘅套件。</value>
+    <value>瀏覽目錄，找到您項目所需的套件。</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建構，随处執行。完全容器化架構。</value>
+    <value>一次建構，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>打造你的下一個大項目，</value>
@@ -247,7 +246,7 @@
     <value>複製指令</value>
   </data>
   <data name="Copy your registry address and keep using your existing client." xml:space="preserve">
-    <value>複製您的登錄地址，並繼續使用現有客戶端。</value>
+    <value>複製您的註冊表網址，並繼續使用現有的用戶端。</value>
   </data>
   <data name="Core Routing &amp; DI" xml:space="preserve">
     <value>核心路由與依賴注入</value>
@@ -256,7 +255,7 @@
     <value>覆蓋率報告</value>
   </data>
   <data name="Create a key, follow its configuration instructions, and publish your archive." xml:space="preserve">
-    <value>建立金鑰，跟隨其設定說明，然後發布您的存檔。</value>
+    <value>建立金鑰，按照設定說明操作，然後發佈您的套件壓縮檔。</value>
   </data>
   <data name="Create a personal key and publish with your account permissions." xml:space="preserve">
     <value>建立個人金鑰，並使用你的帳戶權限進行發佈。</value>
@@ -286,7 +285,7 @@
     <value>第一天就準備就緒</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
-    <value>深度整合測試與 Authentik。相容 Okta。</value>
+    <value>與 Authentik 進行深度整合測試。相容 Okta。</value>
   </data>
   <data name="Deep integration with DotLang AI" xml:space="preserve">
     <value>與 DotLang AI 深度整合</value>
@@ -306,8 +305,8 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps 原生</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>以 UTC 為主開發，系統會自動將日期轉換並顯示為用戶的本地時間區。</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>全程以 UTC 開發，系統會自動將日期轉換並顯示為用戶的本地時區。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>開發者體驗</value>
@@ -319,7 +318,7 @@
     <value>討論頁面</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker 原生</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>已容器化以便部署</value>
@@ -337,7 +336,7 @@
     <value>輕鬆切換至不同的資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 同記憶體數據庫，方便測試。</value>
+    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>輕鬆撰寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬及真實世界的 HTTP 請求模擬。</value>
@@ -349,7 +348,7 @@
     <value>強制質量閘門</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>企業級 C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>企業功能</value>
@@ -394,10 +393,10 @@
     <value>檔案管理與優化</value>
   </data>
   <data name="Find it." xml:space="preserve">
-    <value>搵到佢。</value>
+    <value>輕鬆尋找。</value>
   </data>
   <data name="Find your next dependency…" xml:space="preserve">
-    <value>搵埋你下一個依賴項目…</value>
+    <value>尋找您的下一個依賴項目…</value>
   </data>
   <data name="Fine-grained RBAC" xml:space="preserve">
     <value>細粒度基於角色的訪問控制</value>
@@ -409,7 +408,7 @@
     <value>彈性 API</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>創辦人兼建築師，Aiursoft</value>
+    <value>Aiursoft 創辦人兼架構師</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>框架與解決方案</value>
@@ -430,7 +429,7 @@
     <value>常見問題</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>來自建築師</value>
+    <value>來自架構師</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>完整 RBAC</value>
@@ -463,7 +462,7 @@
     <value>全球規模</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>全球拓展，無需額外努力</value>
+    <value>全球拓展，無需額外努力。</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>前往控制台</value>
@@ -475,7 +474,7 @@
     <value>處理重複執行的工作，例如清理和同步，並提供全面的GUI以監控執行歷史和記錄。</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>實用教程，適合電腦科學實習生</value>
+    <value>實用教程，適合電腦科學實習生。</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>基於策略手寫</value>
@@ -493,10 +492,10 @@
     <value>你好世界！</value>
   </data>
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
-    <value>以下係一啲你可能想搵嘅答案。</value>
+    <value>以下是一些您可能正在尋找的答案。</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>等我哋社群嘅開發者同你分享下。</value>
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
+    <value>以下是我們社群開發者的評價。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>高質素</value>
@@ -513,7 +512,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>我如何部署我的應用程式？</value>
   </data>
-  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a nopkg; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a nopkg; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>我開發 Aiursoft Nopkg 是因為厭倦了為每一個新的企業項目重複設置相同的 Auth、Log 和 CI/CD 管道。這不僅僅是一個模板；它是多年高併發生產環境中總結的最佳實踐的結晶。它讓我的團隊可以跳過枯燥的設置，直接進入業務邏輯的開發。</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -529,7 +528,7 @@
     <value>包含教學指南</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含豐富嘅文檔同實用例子，讓你快速上手。</value>
+    <value>包含豐富的說明文件及實用範例，助您快速上手。</value>
   </data>
   <data name="Install packages" xml:space="preserve">
     <value>安裝套件</value>
@@ -547,7 +546,7 @@
     <value>互操作性</value>
   </data>
   <data name="Is it free to use Aiursoft Nopkg?" xml:space="preserve">
-    <value>使用 Aiursoft Nopkg 係咪免費㗎？</value>
+    <value>使用 Aiursoft Nopkg 是否免費？</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>工作佇列與排程 GUI</value>
@@ -556,7 +555,7 @@
     <value>參與討論</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>加入我哋嘅社群，立即開始構建！</value>
+    <value>加入我們的社群，立即開始建構！</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
     <value>加入我們不斷壯大的開發者社區，共同打造下一代網絡應用程式。</value>
@@ -727,7 +726,7 @@
     <value>本地發布。按需鏡像。</value>
   </data>
   <data name="Publish what you build. Cache what you depend on. Bring your npm packages together in one place, with the tools you already use." xml:space="preserve">
-    <value>發佈你開發嘅內容。快取你依賴嘅資源。將你嘅 npm 套件集中喺一個地方，配合你已經使用緊嘅工具。</value>
+    <value>發佈您構建的套件，快取您依賴的套件。將您的 npm 套件集中於一處，並搭配現有工具使用。</value>
   </data>
   <data name="Publish with a personal API key and manage package ownership. Once a package is published locally, its future stays in your hands." xml:space="preserve">
     <value>使用個人 API 金鑰發布並管理套件擁有權。一旦套件在本地發布，其未來便掌握在你手中。</value>
@@ -801,11 +800,11 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能設定覆蓋</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>智能深色模式會根據用戶的系統設定自動調整。</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，會自動適應使用者嘅系統設定。</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>標準 OpenID</value>
@@ -814,13 +813,13 @@
     <value>標準實作。無需重新編譯即可切換提供者。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>開始交付價值</value>
+    <value>開始交付價值。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>由一條 &apos;docker run&apos; 命令開始。</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>由一條 'docker run' 命令開始。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>無需任何配置即可啟動</value>
@@ -835,7 +834,7 @@
     <value>嚴格單元測試</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>嚴格的程式碼檢查規則及預設零警告</value>
+    <value>嚴格的程式碼檢查規則及預設零警告。</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>嚴格的程式碼檢查規則，預設專案中無警告。</value>
@@ -870,11 +869,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>理念</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>最穩健、經過實戰考驗的 .NET 企業級基礎架構。從身份認證到人工智能，我們已解決所有難題，讓你無需再煩惱。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>導覽列會根據用戶角色同權限自動調整。</value>
+    <value>導覽列會根據用戶角色及權限自動調整。</value>
   </data>
   <data name="The nopkg is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>此模板專為簡易部署而設計。它包含完整的 Docker 支援，因此您可以將應用程式容器化並在任何地方運行。您亦可直接將其部署到 IIS、Azure App Service 或任何支援 ASP.NET Core 的伺服器上。</value>
@@ -891,7 +890,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>時區感知欄位</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>由包括 AnduinOS、StatHub 和 Warp 在內的生產級應用程式信賴。我們不僅分享這段程式碼；我們更將整個業務運作於其上。</value>
   </data>
   <data name="Two ecosystems. One familiar experience." xml:space="preserve">
@@ -910,10 +909,10 @@
     <value>用法</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>你可以將佢作為你 SaaS 嘅基礎、流動應用嘅後端、公司網站，或者個人網誌。可能性係無窮無盡嘅。</value>
+    <value>您可以將它作為 SaaS 應用的基礎、流動應用程式的後端、企業網站或個人網誌。可能性無窮無盡。</value>
   </data>
   <data name="Use it. Ship it." xml:space="preserve">
-    <value>用佢。發佢。</value>
+    <value>即取即用，快速發佈。</value>
   </data>
   <data name="Use the commands below to connect to this instance. Publishing requires a personal key and permission to publish." xml:space="preserve">
     <value>請使用以下指令連線到此實例。發布需要個人金鑰及發布權限。</value>
@@ -928,30 +927,30 @@
     <value>歡迎</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
-    <value>我需要準備啲咩先可以開始？</value>
+    <value>我需要準備什麼才能開始？</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
-    <value>我哋嘅開發者點樣講</value>
+    <value>我們的開發者怎麼說</value>
   </data>
   <data name="Why choose Aiursoft Nopkg?" xml:space="preserve">
     <value>為何選擇 Aiursoft Nopkg？</value>
   </data>
   <data name="Why use the Aiursoft Nopkg?" xml:space="preserve">
-    <value>點解要用 Aiursoft 模板？</value>
+    <value>為何使用 Aiursoft Nopkg？</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
   <data name="Yes, Aiursoft Nopkg is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>係嘅，Aiursoft Nopkg 係完全免費同開源嘅，採用 MIT 許可證。你可以用喺個人同商業項目度，唔使畀任何費用。</value>
+    <value>是的，Aiursoft Nopkg 採用 MIT 授權條款，完全免費且開源。您可以免費將其用於個人及商業項目。</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>你可以透過 GitHub Discussions 獲得社群支援。請瀏覽我們的</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>你需要安裝 .NET 10 SDK、npm 同你鍾意嘅 IDE，例如 Visual Studio 或者 JetBrains Rider。完整嘅設定指南可以喺我哋嘅說明文件度搵到。</value>
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+    <value>您需要安裝 .NET 10 SDK、npm 及您喜愛的 IDE，例如 Visual Studio 或 JetBrains Rider。完整的設定指南可在我們的說明文件中找到。</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>您的企業用戶無需重複註冊。</value>
   </data>
   <data name="Your npm registry, ready when you need it." xml:space="preserve">
@@ -993,5 +992,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>提供 java.time API</value>
   </data>
-
 </root>

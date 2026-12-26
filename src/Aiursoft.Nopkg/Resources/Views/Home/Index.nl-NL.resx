@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Fire-and-forget&quot;-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>"Fire-and-forget"-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
   </data>
   <data name="01 / Connect your client" xml:space="preserve">
     <value>01 / Koppel uw client</value>
@@ -81,7 +80,7 @@
   <data name="Aiursoft Nopkg" xml:space="preserve">
     <value>Aiursoft Nopkg</value>
   </data>
-  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Nopkg is onze definitieve keuze voor enterprise projecten! Het is gebouwd voor ontwikkelaars en is lichtgewicht maar krachtig. We kunnen alle standaardcode voor authenticatie en gebruikersbeheer overslaan.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -121,7 +120,7 @@
     <value>Automatische tijdzoneafhandeling</value>
   </data>
   <data name="Automatic UTC/Local conversion" xml:space="preserve">
-    <value>Automatische UTC/Locale conversie</value>
+    <value>Automatische UTC/lokale conversie</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
     <value>Automatische, AI-gestuurde vertaling in 28 talen voor wereldwijde reikwijdte.</value>
@@ -133,13 +132,13 @@
     <value>Automatisch implementeren naar Docker Swarm of Kubernetes-clusters.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>OpenID-roles automatisch synchroniseren. Gecentraliseerd regelbeheer.</value>
+    <value>OpenID-rollen automatisch synchroniseren. Gecentraliseerd regelbeheer.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Achtergrondtaakverwerking</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
-    <value>Beginner Vriendelijk</value>
+    <value>Beginnersvriendelijk</value>
   </data>
   <data name="Better together" xml:space="preserve">
     <value>Samen beter</value>
@@ -175,7 +174,7 @@
     <value>Ingebouwde Auth</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
-    <value>Ingebouwde GUI voor takenwachtlijst</value>
+    <value>Ingebouwde GUI voor takenwachtrij</value>
   </data>
   <data name="Built-in OAuth2/OIDC client support" xml:space="preserve">
     <value>Ingebouwde OAuth2/OIDC-clientondersteuning</value>
@@ -193,7 +192,7 @@
     <value>Ingebouwd gebruikersbeheer</value>
   </data>
   <data name="Built-in administration panel" xml:space="preserve">
-    <value>Ingebouwde beheerpanel</value>
+    <value>Ingebouwd beheerpaneel</value>
   </data>
   <data name="Built-in method-level security" xml:space="preserve">
     <value>Ingebouwde methodeniveau-beveiliging</value>
@@ -235,7 +234,7 @@
     <value>Koppel uw client</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Consistency Validatie</value>
+    <value>Consistentievalidatie</value>
   </data>
   <data name="Coordinate Comfortably" xml:space="preserve">
     <value>Comfortabel coördineren</value>
@@ -253,7 +252,7 @@
     <value>Kernrouting &amp; DI</value>
   </data>
   <data name="Coverage Report" xml:space="preserve">
-    <value>Coverage Rapport</value>
+    <value>Dekkingsrapport</value>
   </data>
   <data name="Create a key, follow its configuration instructions, and publish your archive." xml:space="preserve">
     <value>Maak een sleutel aan, volg de configuratie-instructies en publiceer je archief.</value>
@@ -262,7 +261,7 @@
     <value>Maak een persoonlijke sleutel en publiceer met de rechten van je account.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
-    <value>Kruisplatform</value>
+    <value>Platformonafhankelijk</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Aangepaste ontwikkeling vereist</value>
@@ -298,7 +297,7 @@
     <value>Ontworpen voor iedereen, van beginners tot experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Ontworpen voor de container-tijdperk. Inclusief vooraf geconfigureerde CI/CD-pijplijnen voor GitLab. Push code, slagen strikt voor linting, automatisch testen en automatisch deployen naar Docker Swarm of Kubernetes.</value>
+    <value>Ontworpen voor het containertijdperk. Inclusief vooraf geconfigureerde CI/CD-pijplijnen voor GitLab. Push code, doorsta strenge linting, test automatisch en implementeer automatisch naar Docker Swarm of Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -306,11 +305,11 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps-natief</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Ontwikkel uitsluitend in UTC terwijl het systeem automatisch datums converteert en weergeeft in de lokale tijdzone van de gebruiker.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
-    <value>Ontwikkelaarsexperientie</value>
+    <value>Ontwikkelaarservaring</value>
   </data>
   <data name="Development preview. Not ready to replace your production registry." xml:space="preserve">
     <value>Ontwikkelingspreview. Nog niet klaar om uw productieregister te vervangen.</value>
@@ -355,7 +354,7 @@
     <value>Ondernemingsfuncties</value>
   </data>
   <data name="Enterprise Ready" xml:space="preserve">
-    <value>Enterprise Klaar</value>
+    <value>Klaar voor bedrijven</value>
   </data>
   <data name="Enterprise Security" xml:space="preserve">
     <value>Bedrijfsbeveiliging</value>
@@ -463,7 +462,7 @@
     <value>Wereldwijde Schaal</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Globaal gaan zonder extra moeite.</value>
+    <value>Ga wereldwijd zonder extra moeite.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Ga naar dashboard</value>
@@ -495,7 +494,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Hier zijn enkele antwoorden waar je mogelijk naar op zoek bent.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Dit is wat ontwikkelaars uit onze community te zeggen hebben.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -513,7 +512,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Hoe implementeer ik mijn applicatie?</value>
   </data>
-  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a nopkg; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a nopkg; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Ik heb Aiursoft Nopkg gemaakt omdat ik het zat was om steeds dezelfde Auth, Log en CI/CD-pijplijnen in te stellen voor elk nieuwe enterprise-project. Dit is niet zomaar een sjabloon; het is de geconcentreerde beste praktijken uit jaren van productieomgevingen met hoge concurrentie. Het stelt mijn team in staat om de saaie setup over te slaan en direct aan de kern van de businesslogica te beginnen.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -538,10 +537,10 @@
     <value>Geïntegreerd Bestandsbeheer</value>
   </data>
   <data name="Integration Testing Harness" xml:space="preserve">
-    <value>Integrationstestkader</value>
+    <value>Integratietestkader</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
-    <value>Internvriendelijk</value>
+    <value>Stagiairvriendelijk</value>
   </data>
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabiliteit</value>
@@ -562,7 +561,7 @@
     <value>Sluit je aan bij onze groeiende community van ontwikkelaars die de volgende generatie webapplicaties bouwen.</value>
   </data>
   <data name="K8s / Swarm Ready" xml:space="preserve">
-    <value>K8s / Swarm-klant</value>
+    <value>Klaar voor K8s / Swarm</value>
   </data>
   <data name="Less friction." xml:space="preserve">
     <value>Minder wrijving.</value>
@@ -574,10 +573,10 @@
     <value>MIT-licentie</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>MIT-licentie</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
-    <value>Hoog codekwaliteit behouden</value>
+    <value>Hoge codekwaliteit behouden</value>
   </data>
   <data name="Make your next release" xml:space="preserve">
     <value>Maak je volgende release</value>
@@ -712,7 +711,7 @@
     <value>Pint of vergelijkbaar nodig</value>
   </data>
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
-    <value>Voorgeconfigureerde /healthz-en readiness-probes</value>
+    <value>Voorgeconfigureerde /healthz- en readiness-probes</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
     <value>Voorgeconfigureerde CI/CD-pijpleidingen specifiek voor GitLab.</value>
@@ -775,7 +774,7 @@
     <value>Werkt zonder dat een internetverbinding vereist is.</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
-    <value>Geplande taakbeheer</value>
+    <value>Beheer van geplande taken</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integreer naadloos met elke OpenID Connect-provider, met automatische rollensynchronisatie.</value>
@@ -787,13 +786,13 @@
     <value>Zoek pakketten</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>Shift met vertrouwen</value>
+    <value>Stap met vertrouwen over</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Eenvoudig &amp; Gemakkelijk</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Single Container</value>
+    <value>Enkele container</value>
   </data>
   <data name="Skip to content" xml:space="preserve">
     <value>Overslaan naar inhoud</value>
@@ -801,11 +800,11 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Slimme configuratie-overschrijvingen</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Slimme donkere modus die zich aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Slimme donkere modus die automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>Slimme donkere modus die zich automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>Standaard OpenID</value>
@@ -819,8 +818,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Start een nieuw project</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Begin met een enkele &apos;docker run&apos; opdracht.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Begin met een enkele 'docker run' opdracht.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Start zonder configuratie</value>
@@ -832,13 +831,13 @@
     <value>Strikte lintregels</value>
   </data>
   <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Strikt eenheidstesting</value>
+    <value>Strikte eenheidstests</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Strikte lintregels en nul waarschuwingen standaard.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
-    <value>Strikt lintingregels met 0 waarschuwingen in het standaardproject.</value>
+    <value>Strikte lintingregels met 0 waarschuwingen in het standaardproject.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Sterk consistente linting</value>
@@ -870,7 +869,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>De filosofie</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>De definitieve, bewezen .NET enterprise basis. Van Auth tot AI, hebben we de lastige onderdelen opgelost, zodat u dat niet hoeft te doen.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -891,7 +890,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Velden met tijdzone-informatie</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>Vertrouwd door productie-gebaseerde toepassingen, waaronder AnduinOS, StatHub en Warp. We delen deze code niet alleen; we draaien onze hele bedrijfsactiviteiten erop.</value>
   </data>
   <data name="Two ecosystems. One familiar experience." xml:space="preserve">
@@ -916,7 +915,7 @@
     <value>Gebruik het. Publiceer het.</value>
   </data>
   <data name="Use the commands below to connect to this instance. Publishing requires a personal key and permission to publish." xml:space="preserve">
-    <value>Gebruik de onderstaande commando&apos;s om verbinding te maken met deze instantie. Publiceren vereist een persoonlijke sleutel en de machtiging om te publiceren.</value>
+    <value>Gebruik de onderstaande commando's om verbinding te maken met deze instantie. Publiceren vereist een persoonlijke sleutel en de machtiging om te publiceren.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Bekijk op GitHub</value>
@@ -948,10 +947,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Je kunt gemeenschapsondersteuning krijgen via GitHub Discussions. Bezoek onze</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Je hebt de .NET 10 SDK, npm en je favoriete IDE nodig, zoals Visual Studio of JetBrains Rider. Je kunt de volledige installatiehandleiding in onze documentatie vinden.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>Uw bedrijfsgebruikers hoeven zich niet herhaaldelijk te registreren.</value>
   </data>
   <data name="Your npm registry, ready when you need it." xml:space="preserve">
@@ -993,5 +992,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API beschikbaar</value>
   </data>
-
 </root>

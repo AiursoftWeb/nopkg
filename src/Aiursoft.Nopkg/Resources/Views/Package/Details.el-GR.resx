@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Author" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Author" xml:space="preserve">
     <value>Συγγραφέας</value>
   </data>
   <data name="Available versions" xml:space="preserve">
@@ -49,10 +48,10 @@
     <value>Σελίδες εξαρτώμενων πακέτων</value>
   </data>
   <data name="Deprecated" xml:space="preserve">
-    <value>Παρακαλούμε μη χρησιμοποιείτε</value>
+    <value>Καταργημένο</value>
   </data>
   <data name="Deprecated version" xml:space="preserve">
-    <value>Αποκρουσμένη έκδοση</value>
+    <value>Καταργημένη έκδοση</value>
   </data>
   <data name="Development dependencies" xml:space="preserve">
     <value>Εξαρτήσεις ανάπτυξης</value>
@@ -82,13 +81,13 @@
     <value>Χωρίς εξαρτήσεις</value>
   </data>
   <data name="No dependent packages on this server" xml:space="preserve">
-    <value>Καμία εξαρτώμενη συσκευασία σε αυτόν τον διακομιστή</value>
+    <value>Κανένα εξαρτώμενο πακέτο σε αυτόν τον διακομιστή</value>
   </data>
-  <data name="No readme was included in this package&apos;s metadata." xml:space="preserve">
+  <data name="No readme was included in this package's metadata." xml:space="preserve">
     <value>Δεν συμπεριλήφθηκε readme στα μεταδεδομένα αυτού του πακέτου.</value>
   </data>
   <data name="Not provided" xml:space="preserve">
-    <value>Δεν έχει παρέχεται</value>
+    <value>Δεν παρέχεται</value>
   </data>
   <data name="Optional dependencies" xml:space="preserve">
     <value>Προαιρετικές εξαρτήσεις</value>
@@ -118,13 +117,13 @@
     <value>Πηγή πακέτου</value>
   </data>
   <data name="Packages on this registry that declare a runtime, peer, or optional dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
-    <value>Πακέτα σε αυτό το μητρώο που δηλώνουν εξάρτηση runtime, peer ή προαιρετική εξάρτηση σε αυτό το πακέτο. Αυτό δεν είναι ένα κατάλογος έργων ή αριθμών λήψεων.</value>
+    <value>Πακέτα σε αυτό το μητρώο που δηλώνουν εξάρτηση runtime, peer ή προαιρετική εξάρτηση σε αυτό το πακέτο. Αυτό δεν είναι κατάλογος έργων ή αριθμός λήψεων.</value>
   </data>
   <data name="Page {0} of {1}" xml:space="preserve">
     <value>Σελίδα {0} από {1}</value>
   </data>
   <data name="Peer dependencies" xml:space="preserve">
-    <value>Εξαρτήσεις συνοδών</value>
+    <value>Ομότιμες εξαρτήσεις</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Προηγούμενο</value>
@@ -136,7 +135,7 @@
     <value>Δημοσιευμένο</value>
   </data>
   <data name="Readme" xml:space="preserve">
-    <value>Ανάγνωση</value>
+    <value>README</value>
   </data>
   <data name="Registry" xml:space="preserve">
     <value>Μητρώο</value>
@@ -172,7 +171,7 @@
     <value>Δοκιμάστε ξανά αργότερα ή επιστρέψτε στον κατάλογο πακέτων.</value>
   </data>
   <data name="Upstream mirror" xml:space="preserve">
-    <value>Καθρέπτης ανωτέρω</value>
+    <value>Καθρέφτης upstream</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Χρησιμοποιείται από</value>
@@ -198,5 +197,4 @@
   <data name="npm package" xml:space="preserve">
     <value>πακέτο npm</value>
   </data>
-
 </root>
