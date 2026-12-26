@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="API Key Created!" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="API Key Created!" xml:space="preserve">
     <value>API 金鑰已建立！</value>
   </data>
   <data name="API Keys" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>返回 API 金鑰</value>
   </data>
   <data name="Configure npm Registry" xml:space="preserve">
-    <value>設定 npm 登錄</value>
+    <value>設定 npm 註冊表</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>複製</value>
@@ -60,11 +59,11 @@
   <data name="No expiration" xml:space="preserve">
     <value>無限期</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
     <value>請立即複製您的新 API 金鑰。您將無法再次查看！</value>
   </data>
   <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
-    <value>只需一次將本機 npm 客戶端指向此登錄處，即可讓安裝從該處解析。</value>
+    <value>只需將本機 npm 用戶端指向此註冊表一次，之後安裝時即可從此處解析套件。</value>
   </data>
   <data name="Publish with npm" xml:space="preserve">
     <value>使用 npm 發佈</value>
@@ -76,7 +75,7 @@
     <value>請立即儲存此金鑰。此金鑰只會顯示一次。</value>
   </data>
   <data name="Set NOPKG_TOKEN to your saved key, then add this entry to your private npm configuration." xml:space="preserve">
-    <value>將 NOPKG_TOKEN 設為你儲存嘅金鑰，然後將呢個項目加入你嘅私人 npm 設定。</value>
+    <value>將 NOPKG_TOKEN 設為您儲存的金鑰，然後將此項目加入您的私人 npm 設定。</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
     <value>僅顯示一次</value>
@@ -106,7 +105,6 @@
     <value>{0} 次調用</value>
   </data>
   <data name="{0} publications" xml:space="preserve">
-    <value>{0} 個出版物</value>
+    <value>{0} 次發佈</value>
   </data>
-
 </root>

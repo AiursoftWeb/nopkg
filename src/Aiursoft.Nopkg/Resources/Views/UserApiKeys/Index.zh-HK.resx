@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="API Keys" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="API Keys" xml:space="preserve">
     <value>API 金鑰</value>
   </data>
   <data name="API key revoked." xml:space="preserve">
@@ -36,7 +35,7 @@
   <data name="Active" xml:space="preserve">
     <value>啟用</value>
   </data>
-  <data name="Active keys" xml:space="preserve">
+  <data name="Active Keys" xml:space="preserve">
     <value>有效金鑰</value>
   </data>
   <data name="All" xml:space="preserve">
@@ -63,10 +62,10 @@
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>建立個人金鑰，以使用您帳戶的權限發佈套件。</value>
   </data>
-  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key's expiration time (up to 100 years) without changing the secret." xml:space="preserve">
     <value>為每台機器或每個管道建立獨立的金鑰，並定期更換。您可以調整任何金鑰的到期時間（最長可達 100 年），而無需更改密鑰。</value>
   </data>
-  <data name="Create your first key" xml:space="preserve">
+  <data name="Create Your First Key" xml:space="preserve">
     <value>建立您的第一個金鑰</value>
   </data>
   <data name="Created" xml:space="preserve">
@@ -78,7 +77,7 @@
   <data name="Expired" xml:space="preserve">
     <value>已過期</value>
   </data>
-  <data name="Expired keys" xml:space="preserve">
+  <data name="Expired Keys" xml:space="preserve">
     <value>已過期金鑰</value>
   </data>
   <data name="Expires" xml:space="preserve">
@@ -96,10 +95,10 @@
   <data name="Keys use your current account permissions." xml:space="preserve">
     <value>金鑰將使用您目前帳戶的權限。</value>
   </data>
-  <data name="Last published package" xml:space="preserve">
+  <data name="Last Published Package" xml:space="preserve">
     <value>最後發佈的套件</value>
   </data>
-  <data name="Last used" xml:space="preserve">
+  <data name="Last Used" xml:space="preserve">
     <value>最後使用</value>
   </data>
   <data name="Manage publishing credentials and see how they are used." xml:space="preserve">
@@ -111,7 +110,7 @@
   <data name="Most Calls" xml:space="preserve">
     <value>最多呼叫</value>
   </data>
-  <data name="Name / key" xml:space="preserve">
+  <data name="Name / Key" xml:space="preserve">
     <value>名稱 / 金鑰</value>
   </data>
   <data name="Never" xml:space="preserve">
@@ -127,7 +126,7 @@
     <value>下一頁</value>
   </data>
   <data name="No API keys match your current filter." xml:space="preserve">
-    <value>冇 API 金鑰符合你而家嘅篩選條件。</value>
+    <value>沒有符合目前篩選條件的 API 金鑰。</value>
   </data>
   <data name="No API keys yet." xml:space="preserve">
     <value>暫時未有任何 API 金鑰。</value>
@@ -186,11 +185,10 @@
   <data name="Use" xml:space="preserve">
     <value>使用</value>
   </data>
-  <data name="Your API keys" xml:space="preserve">
+  <data name="Your API Keys" xml:space="preserve">
     <value>你的 API 金鑰</value>
   </data>
   <data name="Your first release starts here" xml:space="preserve">
     <value>您的首次發布從這裡開始</value>
   </data>
-
 </root>

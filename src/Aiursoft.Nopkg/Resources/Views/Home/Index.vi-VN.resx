@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Hỗ trợ kiểu &quot;Fire-and-forget&quot; cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng đồ họa (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Hỗ trợ kiểu "Fire-and-forget" cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng đồ họa (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
   </data>
   <data name="01 / Connect your client" xml:space="preserve">
     <value>01 / Kết nối client của bạn</value>
@@ -55,7 +54,7 @@
     <value>Một kho lưu trữ gói nên phù hợp với quy trình làm việc của bạn, từ lần cài đặt đầu tiên cho đến lần phát hành tiếp theo.</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
-    <value>Dịch thuật do AI dẫn dắt</value>
+    <value>Dịch thuật bằng AI</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
     <value>Đọc được bởi AI</value>
@@ -67,7 +66,7 @@
     <value>Đạt được nhiều hơn với Aiursoft Nopkg</value>
   </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
-    <value>Các điểm cuối sức khỏe của Actuator được tích hợp sẵn</value>
+    <value>Tích hợp sẵn các điểm cuối kiểm tra trạng thái của Actuator</value>
   </data>
   <data name="Add this registry to your client configuration." xml:space="preserve">
     <value>Thêm registry này vào cấu hình client của bạn.</value>
@@ -81,7 +80,7 @@
   <data name="Aiursoft Nopkg" xml:space="preserve">
     <value>Aiursoft Nopkg</value>
   </data>
-  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Nopkg is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Nopkg là lựa chọn tối ưu cho các dự án doanh nghiệp! Nó được xây dựng cho nhà phát triển, nhẹ nhàng nhưng mạnh mẽ. Chúng ta có thể bỏ qua tất cả các mã mẫu cho xác thực và quản lý người dùng.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -184,7 +183,7 @@
     <value>Middleware OpenID Connect tích hợp sẵn</value>
   </data>
   <data name="Built-in Policy-based authorization" xml:space="preserve">
-    <value>Xác thực dựa trên chính sách tích hợp sẵn</value>
+    <value>Phân quyền dựa trên chính sách tích hợp sẵn</value>
   </data>
   <data name="Built-in Roslyn Analyzers" xml:space="preserve">
     <value>Trình phân tích Roslyn tích hợp sẵn</value>
@@ -226,7 +225,7 @@
     <value>Tài liệu ngắn gọn</value>
   </data>
   <data name="Connect S360 to control mirrored dependencies with package policies and independent artifact verification." xml:space="preserve">
-    <value>Kết nối S360 để kiểm soát các phụ thuộc được nhân bản bằng chính sách gói và xác minh sản phẩm độc lập.</value>
+    <value>Kết nối S360 để kiểm soát các gói phụ thuộc được mirror bằng chính sách gói và xác minh artifact độc lập.</value>
   </data>
   <data name="Connect in a moment" xml:space="preserve">
     <value>Kết nối trong tích tắc</value>
@@ -280,7 +279,7 @@
     <value>Bảng điều khiển cho các tác vụ nền</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Tuần lễ 1 Tuân thủ &amp; Bảo mật.</value>
+    <value>Tuân thủ &amp; Bảo mật ngay từ Ngày đầu.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>Sẵn sàng từ Ngày 1</value>
@@ -306,7 +305,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Phù hợp với DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Phát triển chỉ với UTC trong khi hệ thống tự động chuyển đổi và hiển thị ngày tháng theo múi giờ địa phương của người dùng.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -346,7 +345,7 @@
     <value>Bắt buộc</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>Rào cản chất lượng được thực thi</value>
+    <value>Cổng kiểm soát chất lượng bắt buộc</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
@@ -388,7 +387,7 @@
     <value>Tích hợp hệ thống quản lý tập tin với tính năng nén ảnh đại diện tự động.</value>
   </data>
   <data name="Fetch once. Build again." xml:space="preserve">
-    <value>Tải về một lần. Xây dựng lại.</value>
+    <value>Tải về một lần. Build nhiều lần.</value>
   </data>
   <data name="File Mgmt &amp; Optimization" xml:space="preserve">
     <value>Quản lý &amp; Tối ưu hóa tệp</value>
@@ -436,10 +435,10 @@
     <value>RBAC đầy đủ</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Toàn bộ Mở nguồn</value>
+    <value>Mã nguồn mở Full Stack</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Mở nguồn toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
+    <value>Mã nguồn mở toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Hoàn toàn ngoại tuyến</value>
@@ -460,7 +459,7 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Thang toàn cầu</value>
+    <value>Quy mô toàn cầu</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Mở rộng toàn cầu mà không cần thêm nỗ lực</value>
@@ -481,13 +480,13 @@
     <value>Viết tay dựa trên Chính sách</value>
   </data>
   <data name="Health Checks &amp; Probes" xml:space="preserve">
-    <value>Kiểm tra sức khỏe &amp; Probes</value>
+    <value>Kiểm tra trạng thái &amp; Probe</value>
   </data>
   <data name="Health Checks middleware available" xml:space="preserve">
     <value>Middleware Health Checks có sẵn</value>
   </data>
   <data name="Health check package available" xml:space="preserve">
-    <value>Có gói kiểm tra sức khỏe</value>
+    <value>Có gói kiểm tra trạng thái hệ thống</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Xin chào thế giới!</value>
@@ -495,7 +494,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Dưới đây là một số câu trả lời bạn có thể đang tìm kiếm.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Đây là những gì các nhà phát triển từ cộng đồng của chúng tôi nói.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -513,7 +512,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Làm thế nào để tôi triển khai ứng dụng của mình?</value>
   </data>
-  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a nopkg; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Nopkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a nopkg; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Tôi tạo ra Aiursoft Nopkg vì đã chán việc phải thiết lập lại các pipeline Auth, Log và CI/CD giống nhau cho mỗi dự án doanh nghiệp mới. Đây không chỉ đơn thuần là một mẫu; đây là những nguyên tắc tốt nhất đã được tinh luyện qua nhiều năm hoạt động trong môi trường sản xuất có tải cao. Nó giúp đội của tôi bỏ qua phần thiết lập nhàm chán và nhảy thẳng vào logic kinh doanh.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -574,7 +573,7 @@
     <value>Giấy phép MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>Giấy phép MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Duy trì chất lượng mã nguồn cao</value>
@@ -592,7 +591,7 @@
     <value>Chuyển Đổi Markdown Sang HTML</value>
   </data>
   <data name="Meet Aiursoft Nupkg, our NuGet registry with the same approach to publishing and caching." xml:space="preserve">
-    <value>Gặp gỡ Aiursoft Nupkg, sổ đăng ký NuGet của chúng tôi với cách tiếp cận tương tự về việc xuất bản và bộ nhớ đệm.</value>
+    <value>Khám phá Aiursoft Nupkg, registry NuGet của chúng tôi với cùng cách tiếp cận về phát hành và lưu cache.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Các mô hình được xác thực ở cả phía khách và phía máy chủ dựa trên các chú thích dữ liệu.</value>
@@ -634,7 +633,7 @@
     <value>Cần Laravel Sail</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
-    <value>Cần thư viện phương tiện</value>
+    <value>Cần Medialibrary</value>
   </data>
   <data name="Needs Passport or similar" xml:space="preserve">
     <value>Cần Passport hoặc tương tự</value>
@@ -679,13 +678,13 @@
     <value>Khả năng hoạt động ngoại tuyến</value>
   </data>
   <data name="On-demand mirroring" xml:space="preserve">
-    <value>Ghi hình theo yêu cầu</value>
+    <value>Mirror theo yêu cầu</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Một Click Bắt Đầu</value>
+    <value>Bắt đầu chỉ với một cú nhấp</value>
   </data>
   <data name="One registry. Your everyday tools." xml:space="preserve">
-    <value>Một kho đăng ký. Công cụ hàng ngày của bạn.</value>
+    <value>Một registry. Công cụ hàng ngày của bạn.</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
@@ -801,26 +800,26 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Ghi đè cấu hình thông minh</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự động điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>OpenID tiêu chuẩn</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Thực thi chuẩn. Chuyển đổi nhà cung cấp mà không cần biên dịch.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Bắt đầu Giao hàng Giá trị.</value>
+    <value>Bắt đầu Mang lại Giá trị.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Bắt đầu một dự án mới</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Bắt đầu với một lệnh &apos;docker run&apos; duy nhất.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Bắt đầu với một lệnh 'docker run' duy nhất.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Bắt đầu mà không cần cấu hình</value>
@@ -870,7 +869,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Triết lý</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>Nền tảng doanh nghiệp .NET chính xác, đã được kiểm chứng qua thực tế. Từ Xác thực đến Trí tuệ nhân tạo, chúng tôi đã giải quyết những phần khó khăn để bạn không phải lo lắng.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -891,7 +890,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Trường nhận biết múi giờ</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>Được tin tưởng bởi các ứng dụng sản xuất cấp độ cao, bao gồm AnduinOS, StatHub, và Warp. Chúng tôi không chỉ chia sẻ mã nguồn này; chúng tôi vận hành toàn bộ doanh nghiệp của mình dựa trên nó.</value>
   </data>
   <data name="Two ecosystems. One familiar experience." xml:space="preserve">
@@ -904,7 +903,7 @@
     <value>Đăng nhập thống nhất</value>
   </data>
   <data name="Upstream packages are fetched when needed and stored locally. Cached artifacts stay close to your builds." xml:space="preserve">
-    <value>Các gói upstream được tải về khi cần và lưu trữ cục bộ. Các bản dựng đã được lưu trữ trong bộ nhớ đệm luôn ở gần quy trình xây dựng của bạn.</value>
+    <value>Các gói upstream được tải về khi cần và lưu trữ cục bộ. Các artifact đã lưu cache luôn ở gần quy trình build của bạn.</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Cách sử dụng</value>
@@ -916,7 +915,7 @@
     <value>Sử dụng ngay. Phát hành ngay.</value>
   </data>
   <data name="Use the commands below to connect to this instance. Publishing requires a personal key and permission to publish." xml:space="preserve">
-    <value>Sử dụng các lệnh bên dưới để kết nối với bản đồ này. Việc phát hành yêu cầu một khóa cá nhân và quyền phát hành.</value>
+    <value>Sử dụng các lệnh bên dưới để kết nối với instance này. Việc phát hành yêu cầu một khóa cá nhân và quyền phát hành.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Xem trên GitHub</value>
@@ -948,10 +947,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Bạn có thể nhận hỗ trợ từ cộng đồng thông qua GitHub Discussions. Vui lòng truy cập</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Bạn sẽ cần .NET 10 SDK, npm và IDE yêu thích của bạn, như Visual Studio hoặc JetBrains Rider. Bạn có thể tìm thấy hướng dẫn thiết lập đầy đủ trong tài liệu của chúng tôi.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>Người dùng doanh nghiệp của bạn không cần đăng ký lặp lại.</value>
   </data>
   <data name="Your npm registry, ready when you need it." xml:space="preserve">
@@ -961,7 +960,7 @@
     <value>Registry npm của bạn. Hạ tầng của bạn.</value>
   </data>
   <data name="Your registry, at a glance." xml:space="preserve">
-    <value>Bảng đăng ký của bạn, trong một cái nhìn.</value>
+    <value>Toàn cảnh registry của bạn.</value>
   </data>
   <data name="Your releases, your rules" xml:space="preserve">
     <value>Bản phát hành của bạn, quy tắc của bạn</value>
@@ -993,5 +992,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>Có sẵn API java.time</value>
   </data>
-
 </root>

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="API Key Created!" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="API Key Created!" xml:space="preserve">
     <value>API 金鑰已建立！</value>
   </data>
   <data name="API Keys" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>返回 API 金鑰</value>
   </data>
   <data name="Configure npm Registry" xml:space="preserve">
-    <value>設定 npm 登錄</value>
+    <value>設定 npm 註冊表</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>複製</value>
@@ -60,7 +59,7 @@
   <data name="No expiration" xml:space="preserve">
     <value>無期限</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
     <value>請立即複製您的新 API 金鑰。之後將無法再次看到！</value>
   </data>
   <data name="Point your local npm client to this registry once so installs resolve from it." xml:space="preserve">
@@ -82,7 +81,7 @@
     <value>僅顯示一次</value>
   </data>
   <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
-    <value>請將金鑰儲存為遮罩的 CI 秘密，而不是將其提交到版本控制系統中。</value>
+    <value>請將金鑰儲存為遮罩的 CI 機密，而不是將其提交到版本控制系統中。</value>
   </data>
   <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
     <value>請將此金鑰儲存於您的密碼管理器或 CI 金鑰儲存庫中。</value>
@@ -108,5 +107,4 @@
   <data name="{0} publications" xml:space="preserve">
     <value>{0} 個發行版本</value>
   </data>
-
 </root>
