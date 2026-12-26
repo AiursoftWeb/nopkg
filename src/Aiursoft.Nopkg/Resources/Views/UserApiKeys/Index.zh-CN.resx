@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="API Keys" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Keys" xml:space="preserve">
     <value>API 密钥</value>
   </data>
   <data name="API key revoked." xml:space="preserve">
@@ -56,17 +57,17 @@
   <data name="Create New Key" xml:space="preserve">
     <value>创建新密钥</value>
   </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>创建您的第一个密钥</value>
+  </data>
   <data name="Create a personal API key to publish npm packages using your account permissions." xml:space="preserve">
     <value>创建个人 API 密钥，使用您的账户权限发布 npm 软件包。</value>
   </data>
   <data name="Create a personal key to publish packages with your account permissions." xml:space="preserve">
     <value>创建个人密钥，以使用您的账户权限发布软件包。</value>
   </data>
-  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key's expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
     <value>为每台机器或每个流水线创建独立的密钥，并定期轮换。您可以在不更改密钥值的情况下调整任意密钥的过期时间（最长可达 100 年）。</value>
-  </data>
-  <data name="Create Your First Key" xml:space="preserve">
-    <value>创建您的第一个密钥</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>创建时间</value>
@@ -191,4 +192,5 @@
   <data name="Your first release starts here" xml:space="preserve">
     <value>您的首次发布从这里开始</value>
   </data>
+
 </root>
